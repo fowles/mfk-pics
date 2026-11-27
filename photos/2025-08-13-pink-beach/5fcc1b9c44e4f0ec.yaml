@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Aluterus scriptus"
       confidence: 0.1224
 species:
-- scientific: "Mycteroperca bonaci"
+- scientific: "Mycteroperca tigris"
   role: "primary"
-  confidence: 0.1777
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

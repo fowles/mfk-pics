@@ -38,5 +38,11 @@ species_suggestions:
 species:
 - scientific: "Diodon hystrix"
   role: "primary"
-  confidence: 0.4888
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Clepticus parrae"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
