@@ -14,21 +14,21 @@ video_start_anchored: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-23T17:00:15Z"
+    created: "2026-11-27T14:37:45Z"
     src_mtime: 1786681064.0856776
-    vocab: "e01e9576e2ea"
+    vocab: "bcaad98fab42"
     top:
     - scientific: "Echeneis naucrates"
       confidence: 0.1058
     - scientific: "Caranx ruber"
       confidence: 0.086
     - scientific: "Clepticus parrae"
-      confidence: 0.0445
+      confidence: 0.0444
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-23T17:03:50Z"
+    created: "2026-11-27T14:41:20Z"
     src_mtime: 1786681064.0856776
-    vocab: "e01e9576e2ea"
+    vocab: "bcaad98fab42"
     top:
     - scientific: "Halichoeres garnoti"
       confidence: 0.3868

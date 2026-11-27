@@ -11,21 +11,21 @@ gps_source: "dive_site"
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-23T17:00:15Z"
+    created: "2026-11-27T14:37:45Z"
     src_mtime: 1793715633.1755514
-    vocab: "8254e53ca65c"
+    vocab: "3af16c263b88"
     top:
     - scientific: "Hippocampus reidi"
-      confidence: 0.8394
+      confidence: 0.8393
     - scientific: "Hippocampus erectus"
       confidence: 0.1582
     - scientific: "Histrio histrio"
       confidence: 0.0008
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-23T17:03:50Z"
+    created: "2026-11-27T14:41:20Z"
     src_mtime: 1793715633.1755514
-    vocab: "8254e53ca65c"
+    vocab: "3af16c263b88"
     top:
     - scientific: "Hippocampus reidi"
       confidence: 0.9493

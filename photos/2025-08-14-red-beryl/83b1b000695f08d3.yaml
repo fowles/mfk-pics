@@ -16,28 +16,28 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-23T17:00:15Z"
-    src_mtime: 1786158338.9084635
-    vocab: "8254e53ca65c"
+    created: "2026-11-27T14:37:45Z"
+    src_mtime: 1795525948.116107
+    vocab: "3af16c263b88"
     top:
     - scientific: "Caranx ruber"
-      confidence: 0.4148
+      confidence: 0.7912
+    - scientific: "Ocyurus chrysurus"
+      confidence: 0.0849
     - scientific: "Chromis cyanea"
-      confidence: 0.1689
-    - scientific: "Sepioteuthis sepioidea"
-      confidence: 0.0646
+      confidence: 0.0277
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-23T17:03:50Z"
-    src_mtime: 1786158338.9084635
-    vocab: "8254e53ca65c"
+    created: "2026-11-27T14:41:20Z"
+    src_mtime: 1795525948.116107
+    vocab: "3af16c263b88"
     top:
-    - scientific: "Sparisoma viride"
-      confidence: 0.2787
-    - scientific: "Scarus vetula"
-      confidence: 0.1786
-    - scientific: "Sparisoma aurofrenatum"
-      confidence: 0.1709
+    - scientific: "Caranx ruber"
+      confidence: 0.499
+    - scientific: "Ocyurus chrysurus"
+      confidence: 0.2128
+    - scientific: "Bodianus rufus"
+      confidence: 0.0526
 species:
 - scientific: "Paranthias furcifer"
   role: "primary"

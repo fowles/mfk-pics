@@ -1901,3 +1901,4 @@
 - {scientific: "Neoniphon vexillarius", common: "Dusky Squirrelfish", regions: ["Caribbean"], taxonomy: "Animalia Chordata Teleostei Beryciformes Holocentridae"}
 - {scientific: "Echiophis punctifer", common: "Stippled Spoon-nose Eel", regions: ["Caribbean"], taxonomy: "Animalia Chordata Teleostei Anguilliformes Ophichthidae"}
 - {scientific: "Unknown", common: "Unidentified", manual: true, sort_last: true}
+- {scientific: "Mesochaetopterus stinapa", common: "Palp Worm", regions: ["Caribbean"], taxonomy: "Animalia Annelida Polychaeta Chaetopteridae", taxonomy_details: {missing: ["order"]}}
