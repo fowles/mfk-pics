@@ -1,42 +1,42 @@
-date: '2025-08-14 12:56:24'
-location: Bonaire
-location_source: dive_site
-dive_site: Invisibles
-credit: Delia Kulukundis
-import_album: 2025-08-14 - Bonaire, Invisibles
-import_original_name: IMG_5647.JPG
+date: "2025-08-14 12:51:53"
+location: "Bonaire"
+location_source: "dive_site"
+dive_site: "Invisibles"
+credit: "Delia Kulukundis"
+import_album: "2025-08-14 - Bonaire, Invisibles"
+import_original_name: "IMG_5647.JPG"
 lat: 12.0776183
 lon: -68.28015169999999
-gps_source: dive_site
+gps_source: "dive_site"
 date_reviewed: true
 dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
-    model: hf-hub:imageomics/bioclip-2
-    created: '2026-08-23T18:22:34Z'
+    model: "hf-hub:imageomics/bioclip-2"
+    created: "2026-08-23T18:22:34Z"
     src_mtime: 1786158226.025374
-    vocab: 9eb53da9d7d6
+    vocab: "9eb53da9d7d6"
     top:
-    - scientific: Canthidermis sufflamen
+    - scientific: "Canthidermis sufflamen"
       confidence: 0.9455
-    - scientific: Anisotremus surinamensis
+    - scientific: "Anisotremus surinamensis"
       confidence: 0.0116
-    - scientific: Calamus calamus
+    - scientific: "Calamus calamus"
       confidence: 0.0095
   bioclip-2.5:
-    model: hf-hub:imageomics/bioclip-2.5-vith14
-    created: '2026-08-23T18:25:36Z'
+    model: "hf-hub:imageomics/bioclip-2.5-vith14"
+    created: "2026-08-23T18:25:36Z"
     src_mtime: 1786158226.025374
-    vocab: 9eb53da9d7d6
+    vocab: "9eb53da9d7d6"
     top:
-    - scientific: Canthidermis sufflamen
+    - scientific: "Canthidermis sufflamen"
       confidence: 1.0
-    - scientific: Diodon hystrix
+    - scientific: "Diodon hystrix"
       confidence: 0.0
-    - scientific: Lactophrys bicaudalis
+    - scientific: "Lactophrys bicaudalis"
       confidence: 0.0
 species: []
 culled: true
 species_reviewed:
-- primary
-- secondary
+- "primary"
+- "secondary"
