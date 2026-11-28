@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Urobatis jamaicensis"
       confidence: 0.1191
 species:
-- scientific: "Ogcocephalus nasutus"
+- scientific: "Bothus lunatus"
   role: "primary"
-  confidence: 0.1726
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

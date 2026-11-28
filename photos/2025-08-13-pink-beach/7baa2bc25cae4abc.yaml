@@ -43,7 +43,7 @@ species:
   role: "secondary"
   identified_by: "human"
   confirmed_from: "bioclip-2+bioclip-2.5"
-- scientific: "Epinephelus adscensionis"
+- scientific: "Cephalopholis cruentata"
   role: "primary"
   identified_by: "human"
 species_reviewed:

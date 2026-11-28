@@ -39,13 +39,14 @@ species_suggestions:
     - scientific: "Cephalopholis cruentata"
       confidence: 0.0
 species:
-- scientific: "Epinephelus adscensionis"
-  role: "primary"
-  identified_by: "human"
 - scientific: "Callyspongia plicifera"
   role: "secondary"
   identified_by: "human"
   confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Cephalopholis cruentata"
+  role: "primary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
 species_reviewed:
 - "primary"
 - "secondary"

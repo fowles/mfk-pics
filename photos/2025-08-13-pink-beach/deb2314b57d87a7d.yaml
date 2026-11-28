@@ -39,7 +39,13 @@ species_suggestions:
     - scientific: "Lactophrys triqueter"
       confidence: 0.0603
 species:
-- scientific: "Acanthostracion polygonius"
+- scientific: "Lactophrys bicaudalis"
   role: "primary"
-  confidence: 0.8737
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Sparisoma viride"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

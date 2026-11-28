@@ -39,7 +39,13 @@ species_suggestions:
     - scientific: "Davidaster rubiginosus"
       confidence: 0.0016
 species:
-- scientific: "Erythropodium caribaeorum"
+- scientific: "Cephalopholis cruentata"
   role: "primary"
-  confidence: 0.6258
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+- scientific: "Gymnothorax miliaris"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

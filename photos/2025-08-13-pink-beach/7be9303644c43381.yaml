@@ -40,6 +40,12 @@ species_suggestions:
       confidence: 0.0011
 species:
 - scientific: "Callyspongia plicifera"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Cephalopholis cruentata"
   role: "primary"
-  confidence: 0.7515
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

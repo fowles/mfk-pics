@@ -44,3 +44,4 @@ species_suggestions:
     absorbed_by:
       scientific: "Orbicella annularis"
       confidence: 0.6972
+culled: true
