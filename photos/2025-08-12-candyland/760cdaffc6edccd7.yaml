@@ -39,3 +39,4 @@ species_suggestions:
     - scientific: "Spirobranchus giganteus"
       confidence: 0.0017
 species: []
+culled: true

@@ -38,5 +38,12 @@ species_suggestions:
 species:
 - scientific: "Aulostomus maculatus"
   role: "primary"
-  confidence: 0.5529
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Scarus vetula"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

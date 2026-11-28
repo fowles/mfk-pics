@@ -36,7 +36,15 @@ species_suggestions:
     - scientific: "Scarus taeniopterus"
       confidence: 0.0325
 species:
-- scientific: "Scarus vetula"
+- scientific: "Aulostomus maculatus"
   role: "primary"
-  confidence: 0.5248
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Scarus vetula"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
+cover: "cluster"

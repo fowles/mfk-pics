@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Mycteroperca tigris"
       confidence: 0.1407
 species:
-- scientific: "Enchelycore carychroa"
+- scientific: "Gymnothorax moringa"
   role: "primary"
-  confidence: 0.3332
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -36,7 +36,16 @@ species_suggestions:
     - scientific: "Halichoeres garnoti"
       confidence: 0.0899
 species:
-- scientific: "Sparisoma aurofrenatum"
+- scientific: "Halichoeres garnoti"
   role: "primary"
-  confidence: 0.2883
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Aulostomus maculatus"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Lutjanus mahogoni"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

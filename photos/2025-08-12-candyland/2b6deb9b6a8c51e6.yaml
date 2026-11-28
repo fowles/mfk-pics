@@ -41,4 +41,11 @@ species_suggestions:
     absorbed_by:
       scientific: "Montastraea cavernosa"
       confidence: 0.6755
-species: []
+species:
+- scientific: "Elysia crispata"
+  role: "primary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

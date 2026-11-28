@@ -54,6 +54,9 @@ species:
 - scientific: "Lutjanus mahogoni"
   role: "secondary"
   identified_by: "human"
+- scientific: "Myripristis jacobus"
+  role: "secondary"
+  identified_by: "human"
 species_reviewed:
 - "primary"
 - "secondary"

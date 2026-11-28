@@ -35,8 +35,10 @@ species_suggestions:
       confidence: 0.0579
     - scientific: "Panulirus argus"
       confidence: 0.0212
-species:
-- scientific: "Physeter macrocephalus"
-  role: "primary"
-  confidence: 0.2722
-  identified_by: "bioclip-2"
+species: []
+tags:
+- "entry"
+- "exit"
+species_reviewed:
+- "primary"
+- "secondary"

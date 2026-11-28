@@ -41,3 +41,10 @@ species_suggestions:
     absorbed_by:
       scientific: "Orbicella annularis"
       confidence: 0.7488
+species:
+- scientific: "Chromis multilineata"
+  role: "primary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -41,5 +41,11 @@ species_suggestions:
     absorbed_by:
       scientific: "Orbicella faveolata"
       confidence: 0.8704
-species: []
+species:
+- scientific: "Elysia crispata"
+  role: "primary"
+  identified_by: "human"
 rotation_applied: 270
+species_reviewed:
+- "primary"
+- "secondary"

@@ -37,7 +37,10 @@ species_suggestions:
     - scientific: "Gramma loreto"
       confidence: 0.1063
 species:
-- scientific: "Elysia crispata"
+- scientific: "Gramma loreto"
   role: "primary"
-  confidence: 0.427
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
