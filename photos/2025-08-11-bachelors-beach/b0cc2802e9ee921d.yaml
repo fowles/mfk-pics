@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Serranus tigrinus"
       confidence: 0.1786
 species:
-- scientific: "Haemulon flavolineatum"
+- scientific: "Halichoeres radiatus"
   role: "primary"
-  confidence: 0.2377
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

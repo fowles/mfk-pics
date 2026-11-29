@@ -37,7 +37,13 @@ species_suggestions:
     - scientific: "Acanthostracion polygonius"
       confidence: 0.0495
 species:
-- scientific: "Rypticus saponaceus"
+- scientific: "Gymnothorax moringa"
   role: "primary"
-  confidence: 0.1724
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Chromis multilineata"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+rotation_applied: 270

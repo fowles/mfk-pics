@@ -37,7 +37,9 @@ species_suggestions:
     - scientific: "Monacanthus tuckeri"
       confidence: 0.1243
 species:
-- scientific: "Cantherhines pullus"
+- scientific: "Gymnothorax moringa"
   role: "primary"
-  confidence: 0.1537
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

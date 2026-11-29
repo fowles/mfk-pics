@@ -41,4 +41,11 @@ species_suggestions:
       confidence: 0.1604
     - scientific: "Scarus vetula"
       confidence: 0.1435
-species: []
+species:
+- scientific: "Acanthostracion polygonius"
+  role: "primary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+cover: "cluster"

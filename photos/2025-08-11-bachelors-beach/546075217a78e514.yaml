@@ -38,5 +38,10 @@ species_suggestions:
 species:
 - scientific: "Scorpaena plumieri"
   role: "primary"
-  confidence: 0.9973
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+cluster: "start"
+species_reviewed:
+- "primary"
+- "secondary"
+rotation_applied: 90

@@ -39,8 +39,10 @@ species_suggestions:
     - scientific: "Echidna catenata"
       confidence: 0.0933
 species:
-- scientific: "Holothuria mexicana"
+- scientific: "Sparisoma aurofrenatum"
   role: "primary"
-  confidence: 0.447
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
 rotation_reviewed: true
+species_reviewed:
+- "primary"
+- "secondary"

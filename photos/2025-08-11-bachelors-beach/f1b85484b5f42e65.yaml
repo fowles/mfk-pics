@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Sparisoma viride"
       confidence: 0.0955
 species:
-- scientific: "Scarus iseri"
+- scientific: "Lactophrys triqueter"
   role: "primary"
-  confidence: 0.2182
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

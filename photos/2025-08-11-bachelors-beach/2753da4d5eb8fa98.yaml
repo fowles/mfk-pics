@@ -44,3 +44,4 @@ species_reviewed:
 - "primary"
 - "secondary"
 cluster: "start"
+culled: true

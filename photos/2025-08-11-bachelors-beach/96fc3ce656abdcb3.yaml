@@ -39,7 +39,13 @@ species_suggestions:
     - scientific: "Scarus iseri"
       confidence: 0.1246
 species:
-- scientific: "Hypoplectrus indigo"
+- scientific: "Hypoplectrus puella"
   role: "primary"
-  confidence: 0.2687
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Scarus iseri"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

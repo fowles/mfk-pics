@@ -37,7 +37,9 @@ species_suggestions:
     - scientific: "Ancylomenes pedersoni"
       confidence: 0.111
 species:
-- scientific: "Scorpaena plumieri"
+- scientific: "Bothus lunatus"
   role: "primary"
-  confidence: 0.4989
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
