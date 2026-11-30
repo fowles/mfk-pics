@@ -4,6 +4,7 @@ author: Matthew Kulukundis
 photo_dir: photos
 output_dir: output
 site_url: https://mfk.pics
+dive_day_parts: same_site   # tell apart same-site dives on one day
 feedback:
   repo: "fowles/mfk-pics"
   template: "photo-report.yml"
