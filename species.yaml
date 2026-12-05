@@ -231,7 +231,7 @@
 # Flip `distractor` to move an entry between the two roles - that is the whole
 # migration. Adding one costs a text embedding; it cannot corrupt a good ID.
 
-- {scientific: "Xestospongia muta", common: "Giant Barrel Sponge", regions: ["Caribbean"], distractor: true, taxonomy: "Animalia Porifera Demospongiae Haplosclerida Petrosiidae"}
+- {scientific: "Xestospongia muta", common: "Giant Barrel Sponge", regions: ["Caribbean"], taxonomy: "Animalia Porifera Demospongiae Haplosclerida Petrosiidae"}
 - {scientific: "Aplysina fistularis", common: "Yellow Tube Sponge", regions: ["Caribbean"], distractor: true, taxonomy: "Animalia Porifera Demospongiae Verongiida Aplysinidae"}
 - {scientific: "Aplysina archeri", common: "Stove-pipe Sponge", regions: ["Caribbean"], taxonomy: "Animalia Porifera Demospongiae Verongiida Aplysinidae"}
 - {scientific: "Callyspongia plicifera", common: "Azure Vase Sponge", regions: ["Caribbean"], taxonomy: "Animalia Porifera Demospongiae Haplosclerida Callyspongiidae"}
