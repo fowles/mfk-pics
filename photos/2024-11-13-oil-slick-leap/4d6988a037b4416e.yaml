@@ -24,25 +24,25 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1786680957.1897304
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Bodianus rufus"
-      confidence: 0.2174
+      confidence: 0.2285
     - scientific: "Acropora palmata"
-      confidence: 0.092
+      confidence: 0.0873
     - scientific: "Holacanthus ciliaris"
-      confidence: 0.084
+      confidence: 0.0733
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1786680957.1897304
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Bodianus rufus"
-      confidence: 0.2528
+      confidence: 0.2554
     - scientific: "Acanthurus tractus"
       confidence: 0.2308
     - scientific: "Clepticus parrae"
-      confidence: 0.1678
+      confidence: 0.1645

@@ -24,25 +24,25 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
-    src_mtime: 1786681074.1606848
-    vocab: "bcaad98fab42"
+    created: "2026-12-05T15:48:48Z"
+    src_mtime: 1795878474.7035308
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Chromis cyanea"
-      confidence: 0.6872
+      confidence: 0.6911
     - scientific: "Chromis multilineata"
-      confidence: 0.0617
-    - scientific: "Dendrogyra cylindrus"
-      confidence: 0.03
+      confidence: 0.0731
+    - scientific: "Thalassoma bifasciatum"
+      confidence: 0.0205
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
-    src_mtime: 1786681074.1606848
-    vocab: "bcaad98fab42"
+    created: "2026-12-05T15:52:28Z"
+    src_mtime: 1795878474.7035308
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Clepticus parrae"
-      confidence: 0.4914
+      confidence: 0.4766
     - scientific: "Chromis cyanea"
-      confidence: 0.2251
+      confidence: 0.2373
     - scientific: "Scarus taeniopterus"
-      confidence: 0.0114
+      confidence: 0.0121

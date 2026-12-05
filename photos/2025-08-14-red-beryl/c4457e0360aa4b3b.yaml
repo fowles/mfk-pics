@@ -14,28 +14,28 @@ video_start_anchored: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1794773840.7515192
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Cephalopholis cruentata"
-      confidence: 0.8336
+      confidence: 0.8351
     - scientific: "Epinephelus adscensionis"
-      confidence: 0.1239
+      confidence: 0.1234
     - scientific: "Epinephelus guttatus"
-      confidence: 0.0373
+      confidence: 0.0359
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1794773840.7515192
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Cephalopholis cruentata"
-      confidence: 0.9926
+      confidence: 0.9917
     - scientific: "Epinephelus adscensionis"
-      confidence: 0.0032
+      confidence: 0.0037
     - scientific: "Cephalopholis fulva"
-      confidence: 0.0022
+      confidence: 0.0025
 species:
 - scientific: "Cephalopholis cruentata"
   role: "primary"

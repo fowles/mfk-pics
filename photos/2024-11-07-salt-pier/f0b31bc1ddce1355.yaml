@@ -16,29 +16,33 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1786156360.1778035
-    vocab: "3af16c263b88"
+    vocab: "a0000e95922d"
     top:
     - scientific: "Aplysina archeri"
       confidence: 0.1505
+    - scientific: "Xestospongia muta"
+      confidence: 0.1029
     - scientific: "Gymnothorax miliaris"
       confidence: 0.0717
-    - scientific: "Aulostomus maculatus"
-      confidence: 0.0615
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1786156360.1778035
-    vocab: "3af16c263b88"
+    vocab: "a0000e95922d"
     top:
+    - scientific: "Xestospongia muta"
+      confidence: 0.1589
     - scientific: "Antennarius multiocellatus"
       confidence: 0.0989
     - scientific: "Aplysina archeri"
       confidence: 0.0657
-    - scientific: "Gymnothorax miliaris"
-      confidence: 0.0632
     absorbed_by:
       scientific: "Aplysina fistularis"
       confidence: 0.2506
-species: []
+species:
+- scientific: "Xestospongia muta"
+  role: "primary"
+  confidence: 0.1309
+  identified_by: "bioclip-2+bioclip-2.5"

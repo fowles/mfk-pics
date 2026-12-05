@@ -18,26 +18,26 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1792974113.8140423
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Gramma loreto"
-      confidence: 0.4095
+      confidence: 0.4077
     - scientific: "Chromis cyanea"
-      confidence: 0.2503
+      confidence: 0.2471
     - scientific: "Clepticus parrae"
-      confidence: 0.0748
+      confidence: 0.075
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1792974113.8140423
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Clepticus parrae"
-      confidence: 0.7764
+      confidence: 0.7816
     - scientific: "Bodianus rufus"
-      confidence: 0.1396
+      confidence: 0.1342
     - scientific: "Scarus coeruleus"
-      confidence: 0.0475
+      confidence: 0.0486
 video_start_anchored: true

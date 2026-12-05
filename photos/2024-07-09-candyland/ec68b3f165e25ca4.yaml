@@ -13,28 +13,28 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1786681391.4446433
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Bodianus rufus"
-      confidence: 0.2804
+      confidence: 0.2557
     - scientific: "Cantherhines macrocerus"
-      confidence: 0.2078
+      confidence: 0.2278
     - scientific: "Halichoeres garnoti"
-      confidence: 0.1399
+      confidence: 0.1597
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1786681391.4446433
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Cantherhines macrocerus"
-      confidence: 0.5405
+      confidence: 0.5538
     - scientific: "Halichoeres pictus"
-      confidence: 0.1534
+      confidence: 0.1631
     - scientific: "Cantherhines pullus"
-      confidence: 0.0819
+      confidence: 0.0789
 species:
 - scientific: "Cantherhines macrocerus"
   role: "primary"

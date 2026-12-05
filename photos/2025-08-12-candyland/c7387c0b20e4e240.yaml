@@ -24,25 +24,25 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1794760295.5962536
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Chromis cyanea"
-      confidence: 0.646
+      confidence: 0.6575
     - scientific: "Scarus coeruleus"
-      confidence: 0.032
+      confidence: 0.0305
     - scientific: "Acanthurus coeruleus"
-      confidence: 0.0263
+      confidence: 0.0238
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1794760295.5962536
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Chromis cyanea"
-      confidence: 0.4963
+      confidence: 0.5328
     - scientific: "Acanthurus coeruleus"
-      confidence: 0.2228
+      confidence: 0.1874
     - scientific: "Thalassoma bifasciatum"
-      confidence: 0.0178
+      confidence: 0.0177

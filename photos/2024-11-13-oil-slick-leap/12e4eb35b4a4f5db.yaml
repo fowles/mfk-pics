@@ -24,25 +24,25 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1786680963.4984336
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Bodianus rufus"
-      confidence: 0.3768
+      confidence: 0.3744
     - scientific: "Clepticus parrae"
-      confidence: 0.1903
+      confidence: 0.1904
     - scientific: "Chromis cyanea"
-      confidence: 0.1726
+      confidence: 0.1695
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1786680963.4984336
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Bodianus pulchellus"
-      confidence: 0.2892
+      confidence: 0.3028
     - scientific: "Chromis cyanea"
-      confidence: 0.2028
+      confidence: 0.2034
     - scientific: "Acanthurus coeruleus"
-      confidence: 0.1635
+      confidence: 0.169

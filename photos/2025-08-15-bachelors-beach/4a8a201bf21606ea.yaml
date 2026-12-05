@@ -21,25 +21,25 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1794761067.9637556
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Mithrax spinosissimus"
-      confidence: 0.7371
+      confidence: 0.7361
     - scientific: "Panulirus argus"
-      confidence: 0.0426
+      confidence: 0.0367
     - scientific: "Stenopus hispidus"
-      confidence: 0.0348
+      confidence: 0.036
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1794761067.9637556
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Mithrax spinosissimus"
-      confidence: 0.919
+      confidence: 0.9306
     - scientific: "Malacoctenus triangulatus"
-      confidence: 0.048
-    - scientific: "Antennarius multiocellatus"
-      confidence: 0.0077
+      confidence: 0.0432
+    - scientific: "Sparisoma viride"
+      confidence: 0.0063

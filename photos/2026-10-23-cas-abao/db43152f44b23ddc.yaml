@@ -18,26 +18,26 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1793393053.1697648
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Acanthemblemaria spinosa"
-      confidence: 0.3832
+      confidence: 0.3828
     - scientific: "Octopus insularis"
-      confidence: 0.2693
+      confidence: 0.265
     - scientific: "Acanthemblemaria maria"
-      confidence: 0.2193
+      confidence: 0.2243
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1793393053.1697648
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Acanthemblemaria spinosa"
-      confidence: 0.885
+      confidence: 0.89
     - scientific: "Acanthemblemaria maria"
-      confidence: 0.1149
+      confidence: 0.1099
     - scientific: "Emblemaria pandionis"
       confidence: 0.0
 video_start_anchored: true

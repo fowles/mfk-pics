@@ -16,31 +16,28 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1786156579.3522937
-    vocab: "3af16c263b88"
+    vocab: "a0000e95922d"
     top:
+    - scientific: "Xestospongia muta"
+      confidence: 0.123
     - scientific: "Caranx ruber"
       confidence: 0.0923
     - scientific: "Thalassoma bifasciatum"
       confidence: 0.0682
-    - scientific: "Holacanthus tricolor"
-      confidence: 0.0482
-    absorbed_by:
-      scientific: "Xestospongia muta"
-      confidence: 0.123
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1786156579.3522937
-    vocab: "3af16c263b88"
+    vocab: "a0000e95922d"
     top:
     - scientific: "Aplysina archeri"
       confidence: 0.7417
+    - scientific: "Xestospongia muta"
+      confidence: 0.0483
     - scientific: "Mycteroperca tigris"
       confidence: 0.0297
-    - scientific: "Halichoeres garnoti"
-      confidence: 0.0181
 species:
 - scientific: "Aplysina archeri"
   role: "primary"

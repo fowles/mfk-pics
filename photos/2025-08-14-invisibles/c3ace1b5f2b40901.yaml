@@ -14,31 +14,31 @@ video_start_anchored: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1786681148.0492132
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Pterois volitans"
-      confidence: 0.1361
+      confidence: 0.1315
     - scientific: "Thalassoma bifasciatum"
-      confidence: 0.0761
+      confidence: 0.0757
     - scientific: "Caranx ruber"
-      confidence: 0.0359
+      confidence: 0.0413
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1786681148.0492132
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Astrophyton muricatum"
-      confidence: 0.1113
+      confidence: 0.1226
     - scientific: "Halichoeres garnoti"
-      confidence: 0.0792
+      confidence: 0.0825
     - scientific: "Ginglymostoma cirratum"
-      confidence: 0.0304
+      confidence: 0.0405
     absorbed_by:
       scientific: "Cirrhipathes leutkeni"
-      confidence: 0.2552
+      confidence: 0.2333
 species:
 - scientific: "Caranx ruber"
   role: "primary"

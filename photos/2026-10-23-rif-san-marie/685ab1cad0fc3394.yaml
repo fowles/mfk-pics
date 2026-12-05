@@ -18,26 +18,26 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1793541402.1770735
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Parribacus antarcticus"
-      confidence: 0.9058
+      confidence: 0.9121
     - scientific: "Holothuria mexicana"
-      confidence: 0.0551
-    - scientific: "Bothus lunatus"
-      confidence: 0.008
+      confidence: 0.051
+    - scientific: "Holothuria thomasi"
+      confidence: 0.0084
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1793541402.1770735
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Parribacus antarcticus"
-      confidence: 0.9984
+      confidence: 0.9985
     - scientific: "Scorpaena plumieri"
-      confidence: 0.0013
-    - scientific: "Antennarius multiocellatus"
+      confidence: 0.0012
+    - scientific: "Osachila antillensis"
       confidence: 0.0
 video_start_anchored: true

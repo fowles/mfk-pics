@@ -18,26 +18,26 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1794667255.088993
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Scarus coeruleus"
-      confidence: 0.3043
+      confidence: 0.3035
     - scientific: "Chromis cyanea"
-      confidence: 0.2266
+      confidence: 0.2292
     - scientific: "Clepticus parrae"
-      confidence: 0.1487
+      confidence: 0.1439
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1794667255.088993
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Clepticus parrae"
-      confidence: 0.9054
+      confidence: 0.9237
     - scientific: "Scarus coeruleus"
-      confidence: 0.0317
+      confidence: 0.0245
     - scientific: "Bodianus rufus"
-      confidence: 0.0157
+      confidence: 0.0154
 video_start_anchored: true

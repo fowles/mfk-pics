@@ -21,25 +21,25 @@ species_reviewed:
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-11-27T14:37:45Z"
+    created: "2026-12-05T15:48:48Z"
     src_mtime: 1786681346.6261115
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Aluterus scriptus"
-      confidence: 0.7125
+      confidence: 0.7116
     - scientific: "Cantherhines pullus"
-      confidence: 0.0857
+      confidence: 0.0883
     - scientific: "Monacanthus tuckeri"
-      confidence: 0.0789
+      confidence: 0.0823
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-11-27T14:41:20Z"
+    created: "2026-12-05T15:52:28Z"
     src_mtime: 1786681346.6261115
-    vocab: "bcaad98fab42"
+    vocab: "d8ad035fc29c"
     top:
     - scientific: "Aluterus scriptus"
-      confidence: 0.7498
+      confidence: 0.7497
     - scientific: "Cantherhines pullus"
-      confidence: 0.1801
+      confidence: 0.1792
     - scientific: "Cantherhines macrocerus"
-      confidence: 0.0468
+      confidence: 0.0467
