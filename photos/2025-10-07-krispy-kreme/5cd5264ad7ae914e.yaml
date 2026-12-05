@@ -39,3 +39,4 @@ species:
   role: "primary"
   confidence: 0.1352
   identified_by: "bioclip-2.5"
+culled: true

@@ -43,3 +43,4 @@ species_suggestions:
     absorbed_by:
       scientific: "Cirrhipathes leutkeni"
       confidence: 0.8752
+culled: true

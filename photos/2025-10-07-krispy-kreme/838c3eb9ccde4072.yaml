@@ -35,7 +35,10 @@ species_suggestions:
     - scientific: "Thalassoma bifasciatum"
       confidence: 0.1057
 species:
-- scientific: "Holothuria thomasi"
+- scientific: "Scorpaena plumieri"
   role: "primary"
-  confidence: 0.1767
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

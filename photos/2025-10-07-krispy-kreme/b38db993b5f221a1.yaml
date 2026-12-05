@@ -35,7 +35,10 @@ species_suggestions:
     - scientific: "Scarus vetula"
       confidence: 0.0323
 species:
-- scientific: "Haemulon album"
+- scientific: "Kyphosus sectatrix"
   role: "primary"
-  confidence: 0.2536
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

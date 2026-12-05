@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Neoniphon marianus"
       confidence: 0.0701
 species:
-- scientific: "Holocentrus adscensionis"
+- scientific: "Holocentrus rufus"
   role: "primary"
-  confidence: 0.179
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -38,7 +38,17 @@ species_suggestions:
       scientific: "Antillogorgia americana"
       confidence: 0.2454
 species:
-- scientific: "Acanthostracion polygonius"
+- scientific: "Scorpaena plumieri"
   role: "primary"
-  confidence: 0.1898
-  identified_by: "bioclip-2"
+  identified_by: "human"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Matthew Kulukundis"
+- scientific: "Thalassoma bifasciatum"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
