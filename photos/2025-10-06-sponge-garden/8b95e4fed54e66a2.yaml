@@ -37,7 +37,13 @@ species_suggestions:
     - scientific: "Aplysina archeri"
       confidence: 0.0
 species:
-- scientific: "Xestospongia muta"
+- scientific: "Melichthys niger"
   role: "primary"
-  confidence: 0.8194
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+- scientific: "Xestospongia muta"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

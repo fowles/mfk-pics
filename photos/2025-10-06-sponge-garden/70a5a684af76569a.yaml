@@ -41,3 +41,6 @@ species_suggestions:
     absorbed_by:
       scientific: "Montastraea cavernosa"
       confidence: 0.9952
+species_reviewed:
+- "primary"
+- "secondary"

@@ -35,8 +35,7 @@ species_suggestions:
       confidence: 0.129
     - scientific: "Ophiothrix suensonii"
       confidence: 0.0201
-species:
-- scientific: "Xestospongia muta"
-  role: "primary"
-  confidence: 0.7469
-  identified_by: "bioclip-2+bioclip-2.5"
+species: []
+species_reviewed:
+- "primary"
+- "secondary"

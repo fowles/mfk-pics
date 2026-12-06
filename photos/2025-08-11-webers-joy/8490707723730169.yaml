@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Scarus vetula"
       confidence: 0.0673
 species:
-- scientific: "Aetobatus narinari"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.2964
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

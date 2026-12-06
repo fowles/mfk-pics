@@ -39,3 +39,4 @@ species_suggestions:
       scientific: "Millepora alcicornis"
       confidence: 0.1933
 species: []
+culled: true
