@@ -36,7 +36,23 @@ species_suggestions:
     - scientific: "Elacatinus oceanops"
       confidence: 0.1123
 species:
-- scientific: "Abudefduf saxatilis"
+- scientific: "Carcharhinus perezi"
   role: "primary"
-  confidence: 0.2205
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+- scientific: "Decapterus punctatus"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Clepticus parrae"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Abudefduf saxatilis"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Chromis multilineata"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -42,10 +42,9 @@ species:
   identified_by: "human"
   confirmed_from: "bioclip+bioclip-2+bioclip-2.5"
   reviewed_by: "matt"
-- scientific: "Decapterus macarellus"
+- scientific: "Decapterus punctatus"
   role: "secondary"
   identified_by: "human"
-  reviewed_by: "matt"
 species_reviewed:
 - "primary"
 - "secondary"

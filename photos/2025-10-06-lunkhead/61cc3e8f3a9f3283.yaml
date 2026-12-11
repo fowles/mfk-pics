@@ -42,7 +42,15 @@ species_suggestions:
       scientific: "Antillogorgia americana"
       confidence: 0.2912
 species:
-- scientific: "Callyspongia plicifera"
+- scientific: "Pterois volitans"
   role: "primary"
-  confidence: 0.1691
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Matthew Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

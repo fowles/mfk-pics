@@ -36,7 +36,16 @@ species_suggestions:
     - scientific: "Carcharhinus leucas"
       confidence: 0.0493
 species:
-- scientific: "Carcharhinus limbatus"
+- scientific: "Carcharhinus perezi"
   role: "primary"
-  confidence: 0.3992
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+- scientific: "Decapterus punctatus"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Caranx ruber"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

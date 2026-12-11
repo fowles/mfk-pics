@@ -40,7 +40,14 @@ species_suggestions:
       scientific: "Niphates digitalis"
       confidence: 0.4275
 species:
-- scientific: "Xestospongia muta"
+- scientific: "Pterois volitans"
   role: "primary"
-  confidence: 0.3198
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Matthew Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

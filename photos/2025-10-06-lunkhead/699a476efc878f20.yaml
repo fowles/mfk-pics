@@ -39,7 +39,20 @@ species_suggestions:
     absorbed_by:
       scientific: "Cirrhipathes leutkeni"
       confidence: 0.8902
-species: []
+species:
+- scientific: "Pterois volitans"
+  role: "primary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Matthew Kulukundis"
 corrections:
 - "ancuti-fusion"
 - "hue-shift-clarity"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

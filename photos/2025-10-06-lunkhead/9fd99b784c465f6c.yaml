@@ -36,7 +36,11 @@ species_suggestions:
     - scientific: "Carcharhinus limbatus"
       confidence: 0.035
 species:
-- scientific: "Negaprion brevirostris"
+- scientific: "Carcharhinus perezi"
   role: "primary"
-  confidence: 0.4446
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"
+cover: "cluster"

@@ -37,7 +37,16 @@ species_suggestions:
     - scientific: "Thalassoma bifasciatum"
       confidence: 0.035
 species:
-- scientific: "Cassiopea xamachana"
+- scientific: "Pterois volitans"
   role: "primary"
-  confidence: 0.2039
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Matthew Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

@@ -36,7 +36,16 @@ species_suggestions:
     - scientific: "Carcharhinus perezi"
       confidence: 0.0118
 species:
-- scientific: "Sphyrna lewini"
+- scientific: "Carcharhinus perezi"
   role: "primary"
-  confidence: 0.4332
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Decapterus punctatus"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Clepticus parrae"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

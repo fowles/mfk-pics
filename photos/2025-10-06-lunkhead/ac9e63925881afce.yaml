@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Lutjanus mahogoni"
       confidence: 0.0638
 species:
-- scientific: "Decapterus macarellus"
+- scientific: "Kyphosus vaigiensis"
   role: "primary"
-  confidence: 0.3646
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

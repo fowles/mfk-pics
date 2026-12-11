@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Carcharhinus perezi"
       confidence: 0.066
 species:
-- scientific: "Carcharhinus limbatus"
+- scientific: "Carcharhinus perezi"
   role: "primary"
-  confidence: 0.3809
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

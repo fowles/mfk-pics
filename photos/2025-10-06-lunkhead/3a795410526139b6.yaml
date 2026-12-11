@@ -38,5 +38,14 @@ species_suggestions:
 species:
 - scientific: "Carcharhinus perezi"
   role: "primary"
-  confidence: 0.4312
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Matthew Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true
