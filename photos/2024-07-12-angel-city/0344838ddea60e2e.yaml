@@ -13,30 +13,30 @@ dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786158491.0489028
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Chromis multilineata"
-      confidence: 0.6306
+      confidence: 0.6255
     - scientific: "Decapterus macarellus"
-      confidence: 0.0492
+      confidence: 0.0488
     - scientific: "Caranx latus"
-      confidence: 0.0449
+      confidence: 0.0445
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786158491.0489028
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Chromis multilineata"
-      confidence: 0.5671
+      confidence: 0.5328
     - scientific: "Decapterus macarellus"
-      confidence: 0.1166
-    - scientific: "Caranx crysos"
-      confidence: 0.0641
+      confidence: 0.1096
+    - scientific: "Decapterus punctatus"
+      confidence: 0.0604
 species:
 - scientific: "Chromis multilineata"
   role: "primary"
-  confidence: 0.5989
+  confidence: 0.5792
   identified_by: "bioclip-2+bioclip-2.5"

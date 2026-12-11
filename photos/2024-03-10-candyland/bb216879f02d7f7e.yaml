@@ -16,9 +16,9 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786158872.9458675
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Nemaster grandis"
       confidence: 0.0755
@@ -28,19 +28,19 @@ species_suggestions:
       confidence: 0.0614
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786158872.9458675
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Decapterus macarellus"
-      confidence: 0.1858
+      confidence: 0.1857
     - scientific: "Aluterus scriptus"
-      confidence: 0.1348
+      confidence: 0.1347
     - scientific: "Rhincodon typus"
-      confidence: 0.0466
+      confidence: 0.0465
     absorbed_by:
       scientific: "Cirrhipathes leutkeni"
-      confidence: 0.5581
+      confidence: 0.5578
 species:
 - scientific: "Homo sapiens"
   role: "primary"

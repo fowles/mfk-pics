@@ -16,30 +16,30 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786156583.2143695
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Canthidermis sufflamen"
-      confidence: 0.6339
+      confidence: 0.6337
     - scientific: "Trachinotus falcatus"
-      confidence: 0.1791
+      confidence: 0.179
     - scientific: "Lachnolaimus maximus"
       confidence: 0.0231
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786156583.2143695
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Megalops atlanticus"
-      confidence: 0.5523
+      confidence: 0.5522
     - scientific: "Canthidermis sufflamen"
-      confidence: 0.358
+      confidence: 0.3579
     - scientific: "Lutjanus cyanopterus"
       confidence: 0.0718
 species:
 - scientific: "Canthidermis sufflamen"
   role: "primary"
-  confidence: 0.496
+  confidence: 0.4958
   identified_by: "bioclip-2+bioclip-2.5"

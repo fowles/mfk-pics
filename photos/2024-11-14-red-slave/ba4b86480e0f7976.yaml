@@ -13,30 +13,30 @@ dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786156972.010689
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Decapterus macarellus"
-      confidence: 0.5517
+      confidence: 0.5396
     - scientific: "Selar crumenophthalmus"
-      confidence: 0.1868
+      confidence: 0.1827
     - scientific: "Elagatis bipinnulata"
-      confidence: 0.1118
+      confidence: 0.1093
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786156972.010689
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Decapterus macarellus"
-      confidence: 0.5637
+      confidence: 0.5624
     - scientific: "Elagatis bipinnulata"
-      confidence: 0.4327
+      confidence: 0.4317
     - scientific: "Caranx crysos"
       confidence: 0.003
 species:
 - scientific: "Decapterus macarellus"
   role: "primary"
-  confidence: 0.5577
+  confidence: 0.551
   identified_by: "bioclip-2+bioclip-2.5"

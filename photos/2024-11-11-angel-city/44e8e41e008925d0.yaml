@@ -16,30 +16,30 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786156743.7400367
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Caranx crysos"
-      confidence: 0.3376
+      confidence: 0.3363
     - scientific: "Caranx latus"
-      confidence: 0.2506
+      confidence: 0.2496
     - scientific: "Decapterus macarellus"
-      confidence: 0.1292
+      confidence: 0.1287
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786156743.7400367
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Caranx crysos"
-      confidence: 0.6433
+      confidence: 0.637
     - scientific: "Seriola rivoliana"
-      confidence: 0.2052
+      confidence: 0.2032
     - scientific: "Elagatis bipinnulata"
-      confidence: 0.1062
+      confidence: 0.1052
 species:
 - scientific: "Caranx crysos"
   role: "primary"
-  confidence: 0.4904
+  confidence: 0.4867
   identified_by: "bioclip-2+bioclip-2.5"

@@ -16,28 +16,28 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1795525962.2407846
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Anisotremus surinamensis"
-      confidence: 0.3761
+      confidence: 0.376
     - scientific: "Haemulon album"
       confidence: 0.0912
     - scientific: "Sparisoma aurofrenatum"
-      confidence: 0.0817
+      confidence: 0.0816
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1795525962.2407846
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Scarus vetula"
-      confidence: 0.5906
+      confidence: 0.5905
     - scientific: "Sparisoma aurofrenatum"
       confidence: 0.1683
     - scientific: "Haemulon carbonarium"
-      confidence: 0.0812
+      confidence: 0.0811
 species:
 - scientific: "Paranthias furcifer"
   role: "primary"

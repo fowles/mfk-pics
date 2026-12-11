@@ -13,21 +13,21 @@ dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786159054.059638
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Lutjanus mahogoni"
-      confidence: 0.7158
+      confidence: 0.7156
     - scientific: "Lutjanus griseus"
       confidence: 0.1179
     - scientific: "Haemulon aurolineatum"
       confidence: 0.0977
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786159054.059638
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Lutjanus mahogoni"
       confidence: 0.9838
@@ -38,5 +38,5 @@ species_suggestions:
 species:
 - scientific: "Lutjanus mahogoni"
   role: "primary"
-  confidence: 0.8498
+  confidence: 0.8497
   identified_by: "bioclip-2+bioclip-2.5"

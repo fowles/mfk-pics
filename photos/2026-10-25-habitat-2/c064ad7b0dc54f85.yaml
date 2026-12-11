@@ -11,28 +11,28 @@ gps_source: "dive_site"
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1794839082.2519436
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Caranx crysos"
-      confidence: 0.5407
+      confidence: 0.5376
     - scientific: "Caranx ruber"
-      confidence: 0.1522
+      confidence: 0.1513
     - scientific: "Elagatis bipinnulata"
-      confidence: 0.1426
+      confidence: 0.1418
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1794839082.2519436
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Elagatis bipinnulata"
-      confidence: 0.4438
+      confidence: 0.4215
     - scientific: "Caranx crysos"
-      confidence: 0.2769
+      confidence: 0.263
     - scientific: "Caranx ruber"
-      confidence: 0.2516
+      confidence: 0.239
 species:
 - scientific: "Caranx ruber"
   role: "primary"

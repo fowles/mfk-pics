@@ -11,21 +11,21 @@ gps_source: "dive_site"
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1795017287.6475039
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Acropora palmata"
-      confidence: 0.9789
+      confidence: 0.9788
     - scientific: "Dendrogyra cylindrus"
       confidence: 0.0097
     - scientific: "Abudefduf saxatilis"
       confidence: 0.0016
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1795017287.6475039
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Acropora palmata"
       confidence: 0.9947

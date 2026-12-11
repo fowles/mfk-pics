@@ -13,28 +13,28 @@ dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786158137.932015
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Anisotremus surinamensis"
-      confidence: 0.7623
+      confidence: 0.7615
     - scientific: "Haemulon album"
-      confidence: 0.073
+      confidence: 0.0729
     - scientific: "Lutjanus cyanopterus"
       confidence: 0.0475
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786158137.932015
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Lutjanus cyanopterus"
-      confidence: 0.5771
+      confidence: 0.5748
     - scientific: "Haemulon carbonarium"
-      confidence: 0.1834
+      confidence: 0.1827
     - scientific: "Kyphosus sectatrix"
-      confidence: 0.0535
+      confidence: 0.0533
 species:
 - scientific: "Anisotremus surinamensis"
   role: "primary"

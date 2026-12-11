@@ -16,30 +16,30 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786156902.1418853
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Apogon maculatus"
-      confidence: 0.1182
+      confidence: 0.1181
     - scientific: "Chromis multilineata"
-      confidence: 0.1101
+      confidence: 0.11
     - scientific: "Clepticus parrae"
-      confidence: 0.0776
+      confidence: 0.0775
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786156902.1418853
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Chromis multilineata"
-      confidence: 0.6347
+      confidence: 0.6306
     - scientific: "Haemulon aurolineatum"
-      confidence: 0.0724
+      confidence: 0.0719
     - scientific: "Abudefduf saxatilis"
-      confidence: 0.0722
+      confidence: 0.0717
 species:
 - scientific: "Chromis multilineata"
   role: "primary"
-  confidence: 0.3724
+  confidence: 0.3703
   identified_by: "bioclip-2+bioclip-2.5"

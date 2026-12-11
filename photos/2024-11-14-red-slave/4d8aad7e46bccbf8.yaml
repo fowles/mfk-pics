@@ -13,30 +13,30 @@ dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786156977.0050561
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Platybelone argalus"
-      confidence: 0.336
+      confidence: 0.3319
     - scientific: "Jenkinsia lamprotaenia"
-      confidence: 0.2844
+      confidence: 0.281
     - scientific: "Atherinomorus stipes"
-      confidence: 0.1261
+      confidence: 0.1246
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786156977.0050561
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Jenkinsia lamprotaenia"
-      confidence: 0.6454
+      confidence: 0.6287
     - scientific: "Sphyraena barracuda"
-      confidence: 0.146
+      confidence: 0.1422
     - scientific: "Atherinomorus stipes"
-      confidence: 0.0928
+      confidence: 0.0904
 species:
 - scientific: "Jenkinsia lamprotaenia"
   role: "primary"
-  confidence: 0.4649
+  confidence: 0.4549
   identified_by: "bioclip-2+bioclip-2.5"

@@ -13,21 +13,21 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786681137.573116
-    vocab: "d8ad035fc29c"
+    vocab: "257cfda3989f"
     top:
     - scientific: "Acanthurus coeruleus"
-      confidence: 0.41
+      confidence: 0.4092
     - scientific: "Acanthostracion polygonius"
       confidence: 0.1056
     - scientific: "Acanthurus chirurgus"
-      confidence: 0.0955
+      confidence: 0.0953
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786681137.573116
-    vocab: "d8ad035fc29c"
+    vocab: "257cfda3989f"
     top:
     - scientific: "Acanthurus coeruleus"
       confidence: 0.7275

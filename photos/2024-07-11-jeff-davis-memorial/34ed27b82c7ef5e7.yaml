@@ -13,30 +13,30 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786159575.6196282
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Caranx latus"
-      confidence: 0.2619
+      confidence: 0.2616
     - scientific: "Scarus vetula"
-      confidence: 0.2075
+      confidence: 0.2072
     - scientific: "Caranx ruber"
-      confidence: 0.1337
+      confidence: 0.1335
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786159575.6196282
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Caranx ruber"
-      confidence: 0.3308
+      confidence: 0.3303
     - scientific: "Balistes vetula"
-      confidence: 0.2113
+      confidence: 0.211
     - scientific: "Acanthurus coeruleus"
-      confidence: 0.1751
+      confidence: 0.1748
 species:
 - scientific: "Caranx ruber"
   role: "primary"
-  confidence: 0.2323
+  confidence: 0.2319
   identified_by: "bioclip-2+bioclip-2.5"

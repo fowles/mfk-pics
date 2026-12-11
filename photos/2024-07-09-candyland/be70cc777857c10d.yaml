@@ -16,24 +16,24 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786159191.6289628
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Chromis multilineata"
-      confidence: 0.1604
+      confidence: 0.1594
     - scientific: "Caranx latus"
-      confidence: 0.1558
+      confidence: 0.1548
     - scientific: "Melichthys niger"
-      confidence: 0.0835
+      confidence: 0.083
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786159191.6289628
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Melichthys niger"
-      confidence: 0.9041
+      confidence: 0.9038
     - scientific: "Abudefduf saxatilis"
       confidence: 0.0232
     - scientific: "Chromis multilineata"
@@ -41,5 +41,5 @@ species_suggestions:
 species:
 - scientific: "Melichthys niger"
   role: "primary"
-  confidence: 0.4938
+  confidence: 0.4934
   identified_by: "bioclip-2+bioclip-2.5"

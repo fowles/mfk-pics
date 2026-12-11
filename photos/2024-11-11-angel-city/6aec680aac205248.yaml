@@ -16,30 +16,30 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-05T15:48:48Z"
+    created: "2026-12-11T22:22:49Z"
     src_mtime: 1786156744.2017355
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Canthidermis sufflamen"
-      confidence: 0.2747
+      confidence: 0.2746
     - scientific: "Sphyraena barracuda"
       confidence: 0.14
     - scientific: "Carcharhinus perezi"
       confidence: 0.0774
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-05T15:52:28Z"
+    created: "2026-12-11T22:26:25Z"
     src_mtime: 1786156744.2017355
-    vocab: "a0000e95922d"
+    vocab: "28b10f4b2db8"
     top:
     - scientific: "Lutjanus cyanopterus"
-      confidence: 0.5768
+      confidence: 0.5766
     - scientific: "Diodon hystrix"
-      confidence: 0.2119
+      confidence: 0.2118
     - scientific: "Mycteroperca bonaci"
       confidence: 0.1247
 species:
 - scientific: "Lutjanus cyanopterus"
   role: "primary"
-  confidence: 0.2884
+  confidence: 0.2883
   identified_by: "bioclip-2.5"
