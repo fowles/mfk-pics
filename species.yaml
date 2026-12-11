@@ -351,7 +351,7 @@
 - {scientific: "Xenichthys xanti", common: "Salema", regions: ["Eastern Pacific"], taxonomy: "Animalia Chordata Teleostei Perciformes Haemulidae"}
 - {scientific: "Calamus brachysomus", common: "Pacific Porgy", regions: ["Eastern Pacific"], taxonomy: "Animalia Chordata Teleostei Perciformes Sparidae"}
 - {scientific: "Kyphosus elegans", common: "Cortez Chub", regions: ["Eastern Pacific"], taxonomy: "Animalia Chordata Teleostei Perciformes Kyphosidae"}
-- {scientific: "Kyphosus vaigiensis", common: "Brassy Chub", aliases: ["Lowfin Chub"], regions: ["Eastern Pacific", "Indo-Pacific"], taxonomy: "Animalia Chordata Teleostei Perciformes Kyphosidae"}
+- {scientific: "Kyphosus vaigiensis", common: "Brassy Chub", aliases: ["Lowfin Chub"], regions: ["Caribbean", "Eastern Pacific", "Indo-Pacific", "Mediterranean"], taxonomy: "Animalia Chordata Teleostei Perciformes Kyphosidae"}
 - {scientific: "Girella simplicidens", common: "Gulf Opaleye", regions: ["Eastern Pacific"], taxonomy: "Animalia Chordata Teleostei Perciformes Kyphosidae"}
 - {scientific: "Kyphosus azureus", common: "Zebra-perch", aliases: ["Hermosilla azurea"], regions: ["Eastern Pacific"], taxonomy: "Animalia Chordata Teleostei Perciformes Kyphosidae"}
 - {scientific: "Caranx sexfasciatus", common: "Bigeye Trevally", aliases: ["Bigeye Jack"], regions: ["Eastern Pacific", "Indo-Pacific"], taxonomy: "Animalia Chordata Teleostei Perciformes Carangidae"}
