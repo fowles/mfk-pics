@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Chromis cyanea"
       confidence: 0.118
 species:
-- scientific: "Scarus coeruleus"
+- scientific: "Acanthostracion polygonius"
   role: "primary"
-  confidence: 0.1618
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

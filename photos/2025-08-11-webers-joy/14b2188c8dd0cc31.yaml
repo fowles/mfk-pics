@@ -44,3 +44,10 @@ species_suggestions:
     absorbed_by:
       scientific: "Agaricia agaricites"
       confidence: 0.9997
+species:
+- scientific: "Ancylomenes pedersoni"
+  role: "primary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Mycteroperca bonaci"
       confidence: 0.0867
 species:
-- scientific: "Canthidermis sufflamen"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.2281
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

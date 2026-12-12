@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Cantherhines pullus"
       confidence: 0.1144
 species:
-- scientific: "Cantherhines macrocerus"
+- scientific: "Lactophrys triqueter"
   role: "primary"
-  confidence: 0.3795
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

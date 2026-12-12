@@ -45,3 +45,4 @@ species_suggestions:
       scientific: "Porites astreoides"
       confidence: 0.8107
 species: []
+culled: true

@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Mycteroperca venenosa"
       confidence: 0.0651
 species:
-- scientific: "Sepioteuthis sepioidea"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.2778
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

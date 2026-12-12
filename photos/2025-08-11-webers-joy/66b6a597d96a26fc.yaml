@@ -41,5 +41,12 @@ species_suggestions:
 species:
 - scientific: "Hypoplectrus puella"
   role: "primary"
-  confidence: 0.2651
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Halichoeres garnoti"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

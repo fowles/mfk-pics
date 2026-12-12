@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Acanthostracion polygonius"
       confidence: 0.0301
 species:
-- scientific: "Sparisoma viride"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.4289
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

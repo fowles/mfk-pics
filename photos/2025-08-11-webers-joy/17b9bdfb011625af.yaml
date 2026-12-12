@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Mycteroperca venenosa"
       confidence: 0.0866
 species:
-- scientific: "Caranx ruber"
+- scientific: "Acanthostracion polygonius"
   role: "primary"
-  confidence: 0.2254
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

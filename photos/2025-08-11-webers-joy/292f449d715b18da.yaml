@@ -37,7 +37,10 @@ species_suggestions:
     - scientific: "Davidaster rubiginosus"
       confidence: 0.0899
 species:
-- scientific: "Periclimenes yucatanicus"
+- scientific: "Stenorhynchus seticornis"
   role: "primary"
-  confidence: 0.1946
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+cover: "cluster"

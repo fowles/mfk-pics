@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Cantherhines macrocerus"
       confidence: 0.0004
 species:
-- scientific: "Canthidermis sufflamen"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.4985
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
