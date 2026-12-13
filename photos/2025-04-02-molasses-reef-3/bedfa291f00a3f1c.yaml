@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Canthigaster rostrata"
       confidence: 0.0053
 species:
-- scientific: "Sepioteuthis sepioidea"
+- scientific: "Lachnolaimus maximus"
   role: "primary"
-  confidence: 0.4736
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

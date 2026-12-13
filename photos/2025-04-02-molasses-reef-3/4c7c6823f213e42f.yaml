@@ -36,7 +36,14 @@ species_suggestions:
     - scientific: "Hypanus americanus"
       confidence: 0.0214
 species:
-- scientific: "Diodon hystrix"
+- scientific: "Lachnolaimus maximus"
   role: "primary"
-  confidence: 0.3656
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -38,5 +38,11 @@ species_suggestions:
 species:
 - scientific: "Ginglymostoma cirratum"
   role: "primary"
-  confidence: 0.8203
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -36,7 +36,14 @@ species_suggestions:
     - scientific: "Acanthostracion polygonius"
       confidence: 0.0416
 species:
-- scientific: "Canthidermis sufflamen"
+- scientific: "Lachnolaimus maximus"
   role: "primary"
-  confidence: 0.3953
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

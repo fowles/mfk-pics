@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Thalassoma bifasciatum"
       confidence: 0.0731
 species:
-- scientific: "Pomacanthus arcuatus"
+- scientific: "Gymnothorax funebris"
   role: "primary"
-  confidence: 0.2291
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
