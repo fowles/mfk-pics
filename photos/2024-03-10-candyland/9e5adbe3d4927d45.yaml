@@ -16,24 +16,24 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-11T22:22:49Z"
+    created: "2026-12-20T03:07:01Z"
     src_mtime: 1786158873.6944776
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Apogon maculatus"
-      confidence: 0.0459
+      confidence: 0.0458
     - scientific: "Sparisoma viride"
       confidence: 0.0274
     - scientific: "Hypoplectrus indigo"
       confidence: 0.0273
     absorbed_by:
       scientific: "Orbicella annularis"
-      confidence: 0.1241
+      confidence: 0.124
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-11T22:26:25Z"
+    created: "2026-12-20T03:10:39Z"
     src_mtime: 1786158873.6944776
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Diodon hystrix"
       confidence: 0.9852

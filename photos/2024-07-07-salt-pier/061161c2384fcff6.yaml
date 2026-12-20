@@ -13,21 +13,21 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-11T22:22:49Z"
+    created: "2026-12-20T03:07:01Z"
     src_mtime: 1786159955.2359753
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Gerres cinereus"
-      confidence: 0.2779
+      confidence: 0.2778
     - scientific: "Haemulon aurolineatum"
       confidence: 0.1178
     - scientific: "Mulloidichthys martinicus"
       confidence: 0.0923
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-11T22:26:25Z"
+    created: "2026-12-20T03:10:39Z"
     src_mtime: 1786159955.2359753
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Lutjanus mahogoni"
       confidence: 0.7228

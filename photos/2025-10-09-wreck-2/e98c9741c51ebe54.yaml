@@ -12,28 +12,28 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-11T22:22:49Z"
+    created: "2026-12-20T03:07:01Z"
     src_mtime: 1786159819.3374698
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Aplysina archeri"
-      confidence: 0.1124
+      confidence: 0.1121
     - scientific: "Abudefduf saxatilis"
-      confidence: 0.0547
+      confidence: 0.0546
     - scientific: "Caranx ruber"
-      confidence: 0.0513
+      confidence: 0.0512
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-11T22:26:25Z"
+    created: "2026-12-20T03:10:39Z"
     src_mtime: 1786159819.3374698
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Hermodice carunculata"
-      confidence: 0.4685
+      confidence: 0.4682
     - scientific: "Cyphoma gibbosum"
       confidence: 0.0855
     - scientific: "Pennaria disticha"
-      confidence: 0.0628
+      confidence: 0.0627
 species:
 - scientific: "Homo sapiens"
   role: "primary"

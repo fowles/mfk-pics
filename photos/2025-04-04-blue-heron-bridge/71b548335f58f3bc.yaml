@@ -16,21 +16,21 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-11T22:22:49Z"
+    created: "2026-12-20T03:07:01Z"
     src_mtime: 1786157493.7197163
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Cassiopea xamachana"
-      confidence: 0.7572
+      confidence: 0.7571
     - scientific: "Elysia crispata"
       confidence: 0.0496
     - scientific: "Octopus insularis"
       confidence: 0.0406
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-11T22:26:25Z"
+    created: "2026-12-20T03:10:39Z"
     src_mtime: 1786157493.7197163
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Chilomycterus antillarum"
       confidence: 0.3103
@@ -41,5 +41,5 @@ species_suggestions:
 species:
 - scientific: "Cassiopea xamachana"
   role: "primary"
-  confidence: 0.3786
+  confidence: 0.3785
   identified_by: "bioclip-2"

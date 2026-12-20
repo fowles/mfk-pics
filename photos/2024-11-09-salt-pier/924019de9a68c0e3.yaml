@@ -16,21 +16,21 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-11T22:22:49Z"
+    created: "2026-12-20T03:07:01Z"
     src_mtime: 1786156580.9564235
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Gymnothorax funebris"
-      confidence: 0.7431
+      confidence: 0.743
     - scientific: "Gymnothorax miliaris"
       confidence: 0.2003
     - scientific: "Enchelycore carychroa"
       confidence: 0.0292
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-11T22:26:25Z"
+    created: "2026-12-20T03:10:39Z"
     src_mtime: 1786156580.9564235
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Gymnothorax funebris"
       confidence: 0.5679
@@ -41,5 +41,5 @@ species_suggestions:
 species:
 - scientific: "Gymnothorax funebris"
   role: "primary"
-  confidence: 0.6555
+  confidence: 0.6554
   identified_by: "bioclip-2+bioclip-2.5"

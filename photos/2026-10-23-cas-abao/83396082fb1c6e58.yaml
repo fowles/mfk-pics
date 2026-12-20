@@ -11,21 +11,21 @@ gps_source: "dive_site"
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-11T22:22:49Z"
+    created: "2026-12-20T03:07:01Z"
     src_mtime: 1793386151.0022607
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Acanthemblemaria maria"
-      confidence: 0.6475
+      confidence: 0.6474
     - scientific: "Acanthemblemaria spinosa"
       confidence: 0.198
     - scientific: "Emblemaria pandionis"
       confidence: 0.0314
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-11T22:26:25Z"
+    created: "2026-12-20T03:10:39Z"
     src_mtime: 1793386151.0022607
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Acanthemblemaria maria"
       confidence: 0.9111

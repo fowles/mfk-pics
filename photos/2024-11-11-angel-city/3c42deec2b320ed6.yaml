@@ -16,24 +16,24 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-11T22:22:49Z"
+    created: "2026-12-20T03:07:01Z"
     src_mtime: 1786156744.7416294
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Sphyraena barracuda"
-      confidence: 0.1263
+      confidence: 0.1262
     - scientific: "Caranx ruber"
-      confidence: 0.1179
+      confidence: 0.1178
     - scientific: "Scomberomorus regalis"
       confidence: 0.0635
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-11T22:26:25Z"
+    created: "2026-12-20T03:10:39Z"
     src_mtime: 1786156744.7416294
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Sphyraena barracuda"
-      confidence: 0.6587
+      confidence: 0.6586
     - scientific: "Haemulon chrysargyreum"
       confidence: 0.1339
     - scientific: "Mulloidichthys martinicus"
@@ -41,5 +41,5 @@ species_suggestions:
 species:
 - scientific: "Sphyraena barracuda"
   role: "primary"
-  confidence: 0.3925
+  confidence: 0.3924
   identified_by: "bioclip-2+bioclip-2.5"

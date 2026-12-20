@@ -16,30 +16,30 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-11T22:22:49Z"
+    created: "2026-12-20T03:07:01Z"
     src_mtime: 1786158975.68228
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Decapterus macarellus"
-      confidence: 0.3446
+      confidence: 0.334
     - scientific: "Sepioteuthis sepioidea"
-      confidence: 0.2472
+      confidence: 0.2396
     - scientific: "Scomberomorus regalis"
-      confidence: 0.0945
+      confidence: 0.0916
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-11T22:26:25Z"
+    created: "2026-12-20T03:10:39Z"
     src_mtime: 1786158975.68228
-    vocab: "28b10f4b2db8"
+    vocab: "af8ae23143f9"
     top:
     - scientific: "Decapterus macarellus"
-      confidence: 0.4515
+      confidence: 0.4514
     - scientific: "Caranx ruber"
-      confidence: 0.3439
+      confidence: 0.3438
     - scientific: "Sepioteuthis sepioidea"
       confidence: 0.0704
 species:
 - scientific: "Decapterus macarellus"
   role: "primary"
-  confidence: 0.3981
+  confidence: 0.3927
   identified_by: "bioclip-2+bioclip-2.5"
