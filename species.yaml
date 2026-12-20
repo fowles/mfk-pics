@@ -1903,3 +1903,5 @@
 - {scientific: "Unknown", common: "Unidentified", manual: true, sort_last: true}
 - {scientific: "Mesochaetopterus stinapa", common: "Palp Worm", regions: ["Caribbean"], taxonomy: "Animalia Annelida Polychaeta Chaetopteridae", taxonomy_details: {missing: ["order"]}}
 - {scientific: "Decapterus punctatus", common: "Round Scad", regions: ["Caribbean"], taxonomy: "Animalia Chordata Teleostei Perciformes Carangidae"}
+- {scientific: "Sphyraena borealis", common: "Northern Sennet", regions: ["Caribbean"], taxonomy: "Animalia Chordata Teleostei Perciformes Sphyraenidae"}
+- {scientific: "Bispira brunnea", common: "Cluster duster", regions: ["Caribbean"], taxonomy: "Animalia Annelida Polychaeta Sabellida Sabellidae"}
