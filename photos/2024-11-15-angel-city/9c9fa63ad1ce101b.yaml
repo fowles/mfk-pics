@@ -39,7 +39,15 @@ species_suggestions:
     - scientific: "Malacanthus plumieri"
       confidence: 0.0692
 species:
-- scientific: "Halichoeres garnoti"
+- scientific: "Bodianus rufus"
   role: "primary"
-  confidence: 0.3678
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -42,3 +42,4 @@ species_suggestions:
       scientific: "Briareum asbestinum"
       confidence: 0.9009
 species: []
+culled: true

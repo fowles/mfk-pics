@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Halichoeres garnoti"
       confidence: 0.0214
 species:
-- scientific: "Malacanthus plumieri"
+- scientific: "Bodianus rufus"
   role: "primary"
-  confidence: 0.458
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

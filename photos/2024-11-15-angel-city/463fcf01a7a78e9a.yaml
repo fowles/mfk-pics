@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Aluterus scriptus"
       confidence: 0.1624
 species:
-- scientific: "Malacanthus plumieri"
+- scientific: "Sphyraena barracuda"
   role: "primary"
-  confidence: 0.2926
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

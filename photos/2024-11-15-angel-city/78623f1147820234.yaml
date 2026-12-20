@@ -41,8 +41,7 @@ species_suggestions:
     absorbed_by:
       scientific: "Orbicella annularis"
       confidence: 0.1466
-species:
-- scientific: "Aplysina archeri"
-  role: "primary"
-  confidence: 0.0772
-  identified_by: "bioclip-2"
+species: []
+species_reviewed:
+- "primary"
+- "secondary"

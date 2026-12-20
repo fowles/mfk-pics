@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Epinephelus striatus"
       confidence: 0.1075
 species:
-- scientific: "Malacanthus plumieri"
+- scientific: "Gymnothorax funebris"
   role: "primary"
-  confidence: 0.2849
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

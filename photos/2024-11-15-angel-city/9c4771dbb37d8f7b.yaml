@@ -44,4 +44,10 @@ species_suggestions:
     absorbed_by:
       scientific: "Palythoa caribaeorum"
       confidence: 0.684
-species: []
+species:
+- scientific: "Bispira brunnea"
+  role: "primary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

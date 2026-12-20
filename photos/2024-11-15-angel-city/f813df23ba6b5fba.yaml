@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Sphyraena barracuda"
       confidence: 0.0318
 species:
-- scientific: "Aulostomus maculatus"
+- scientific: "Sphyraena barracuda"
   role: "primary"
-  confidence: 0.4322
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

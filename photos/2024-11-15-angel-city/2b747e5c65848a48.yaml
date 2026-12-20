@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Sphyraena barracuda"
       confidence: 0.0869
 species:
-- scientific: "Tylosurus crocodilus"
+- scientific: "Sphyraena borealis"
   role: "primary"
-  confidence: 0.4077
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

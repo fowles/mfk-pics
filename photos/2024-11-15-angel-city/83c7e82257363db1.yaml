@@ -38,8 +38,7 @@ species_suggestions:
       confidence: 0.0939
     - scientific: "Epinephelus itajara"
       confidence: 0.0731
-species:
-- scientific: "Lutjanus cyanopterus"
-  role: "primary"
-  confidence: 0.2865
-  identified_by: "bioclip-2.5"
+species: []
+species_reviewed:
+- "primary"
+- "secondary"
