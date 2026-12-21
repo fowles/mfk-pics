@@ -39,3 +39,6 @@ species_suggestions:
     - scientific: "Chromis cyanea"
       confidence: 0.0058
 species: []
+species_reviewed:
+- "primary"
+- "secondary"

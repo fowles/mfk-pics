@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Lutjanus apodus"
       confidence: 0.2128
 species:
-- scientific: "Haemulon carbonarium"
+- scientific: "Lutjanus apodus"
   role: "primary"
-  confidence: 0.1321
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -42,3 +42,6 @@ species_suggestions:
     absorbed_by:
       scientific: "Antillogorgia americana"
       confidence: 0.9952
+species_reviewed:
+- "primary"
+- "secondary"

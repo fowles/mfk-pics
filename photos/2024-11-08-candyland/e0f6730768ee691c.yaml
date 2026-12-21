@@ -42,3 +42,6 @@ species_suggestions:
       scientific: "Antillogorgia americana"
       confidence: 0.5642
 species: []
+species_reviewed:
+- "primary"
+- "secondary"

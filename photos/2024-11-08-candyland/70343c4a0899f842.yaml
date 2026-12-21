@@ -38,5 +38,12 @@ species_suggestions:
 species:
 - scientific: "Melichthys niger"
   role: "primary"
-  confidence: 0.4599
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Chromis multilineata"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"
