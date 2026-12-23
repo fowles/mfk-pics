@@ -36,7 +36,7 @@ species_suggestions:
     - scientific: "Chaetodon striatus"
       confidence: 0.0
 species:
-- scientific: "Pomacanthus paru"
+- scientific: "Pomacanthus arcuatus"
   role: "primary"
   identified_by: "human"
   confirmed_from: "bioclip-2+bioclip-2.5"
