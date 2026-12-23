@@ -13,27 +13,27 @@ dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-20T03:07:01Z"
-    src_mtime: 1786157488.8461885
-    vocab: "af8ae23143f9"
+    created: "2026-12-23T21:58:35Z"
+    src_mtime: 1798059144.2629142
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Scorpaena plumieri"
-      confidence: 0.992
-    - scientific: "Sparisoma aurofrenatum"
-      confidence: 0.0029
+      confidence: 0.9789
     - scientific: "Pterois volitans"
-      confidence: 0.0013
+      confidence: 0.0093
+    - scientific: "Dactylopterus volitans"
+      confidence: 0.0022
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-20T03:10:39Z"
-    src_mtime: 1786157488.8461885
-    vocab: "af8ae23143f9"
+    created: "2026-12-23T22:02:06Z"
+    src_mtime: 1798059144.2629142
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Scorpaena plumieri"
-      confidence: 0.9998
-    - scientific: "Epinephelus adscensionis"
-      confidence: 0.0002
-    - scientific: "Antennarius multiocellatus"
+      confidence: 1.0
+    - scientific: "Sparisoma viride"
+      confidence: 0.0
+    - scientific: "Ogcocephalus nasutus"
       confidence: 0.0
 species:
 - scientific: "Scorpaena plumieri"

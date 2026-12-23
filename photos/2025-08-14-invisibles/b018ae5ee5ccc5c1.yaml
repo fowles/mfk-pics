@@ -13,21 +13,21 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-20T03:07:01Z"
+    created: "2026-12-23T21:58:35Z"
     src_mtime: 1786158236.9919019
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Melichthys niger"
-      confidence: 0.2665
+      confidence: 0.2664
     - scientific: "Acanthurus tractus"
-      confidence: 0.1689
+      confidence: 0.1688
     - scientific: "Scarus coelestinus"
-      confidence: 0.0921
+      confidence: 0.092
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-20T03:10:39Z"
+    created: "2026-12-23T22:02:06Z"
     src_mtime: 1786158236.9919019
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Scarus coelestinus"
       confidence: 0.6697

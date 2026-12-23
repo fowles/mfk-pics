@@ -17,9 +17,9 @@ rotation_applied: 90
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-20T03:07:01Z"
+    created: "2026-12-23T21:58:35Z"
     src_mtime: 1787029287.18168
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Eretmochelys imbricata"
       confidence: 0.1748
@@ -29,9 +29,9 @@ species_suggestions:
       confidence: 0.0517
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-20T03:10:39Z"
+    created: "2026-12-23T22:02:06Z"
     src_mtime: 1787029287.18168
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Diodon hystrix"
       confidence: 0.5819

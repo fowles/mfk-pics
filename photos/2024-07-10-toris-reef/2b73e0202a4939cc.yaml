@@ -16,30 +16,30 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-20T03:07:01Z"
+    created: "2026-12-23T21:58:35Z"
     src_mtime: 1786160192.5519433
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Chaetodon striatus"
-      confidence: 0.268
+      confidence: 0.2676
     - scientific: "Sepioteuthis sepioidea"
-      confidence: 0.1092
+      confidence: 0.109
     - scientific: "Epinephelus striatus"
-      confidence: 0.0919
+      confidence: 0.0917
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-20T03:10:39Z"
+    created: "2026-12-23T22:02:06Z"
     src_mtime: 1786160192.5519433
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Epinephelus striatus"
-      confidence: 0.4436
+      confidence: 0.4433
     - scientific: "Diodon hystrix"
-      confidence: 0.3595
+      confidence: 0.3592
     - scientific: "Epinephelus itajara"
-      confidence: 0.1417
+      confidence: 0.1416
 species:
 - scientific: "Epinephelus striatus"
   role: "primary"
-  confidence: 0.2677
+  confidence: 0.2675
   identified_by: "bioclip-2+bioclip-2.5"

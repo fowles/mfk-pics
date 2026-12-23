@@ -16,30 +16,30 @@ date_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-20T03:07:01Z"
+    created: "2026-12-23T21:58:35Z"
     src_mtime: 1786160192.5830646
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Pseudupeneus maculatus"
-      confidence: 0.2133
+      confidence: 0.2129
     - scientific: "Epinephelus striatus"
-      confidence: 0.1554
+      confidence: 0.1551
     - scientific: "Chilomycterus antillarum"
-      confidence: 0.0975
+      confidence: 0.0973
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-20T03:10:39Z"
+    created: "2026-12-23T22:02:06Z"
     src_mtime: 1786160192.5830646
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Epinephelus striatus"
-      confidence: 0.921
+      confidence: 0.9137
     - scientific: "Diodon hystrix"
-      confidence: 0.0627
-    - scientific: "Calamus calamus"
-      confidence: 0.0031
+      confidence: 0.0622
+    - scientific: "Archosargus probatocephalus"
+      confidence: 0.008
 species:
 - scientific: "Epinephelus striatus"
   role: "primary"
-  confidence: 0.5382
+  confidence: 0.5344
   identified_by: "bioclip-2+bioclip-2.5"

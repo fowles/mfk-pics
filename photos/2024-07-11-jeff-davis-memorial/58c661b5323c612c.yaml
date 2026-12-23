@@ -13,30 +13,30 @@ dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-20T03:07:01Z"
+    created: "2026-12-23T21:58:35Z"
     src_mtime: 1786159556.6784701
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Epinephelus striatus"
-      confidence: 0.2305
+      confidence: 0.2287
     - scientific: "Abudefduf saxatilis"
-      confidence: 0.2204
+      confidence: 0.2186
     - scientific: "Pomacanthus arcuatus"
-      confidence: 0.0503
+      confidence: 0.0499
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-20T03:10:39Z"
+    created: "2026-12-23T22:02:06Z"
     src_mtime: 1786159556.6784701
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Abudefduf saxatilis"
-      confidence: 0.7536
+      confidence: 0.7509
     - scientific: "Mycteroperca tigris"
-      confidence: 0.1321
+      confidence: 0.1316
     - scientific: "Epinephelus striatus"
-      confidence: 0.0861
+      confidence: 0.0858
 species:
 - scientific: "Abudefduf saxatilis"
   role: "primary"
-  confidence: 0.487
+  confidence: 0.4848
   identified_by: "bioclip-2+bioclip-2.5"

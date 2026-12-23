@@ -14,30 +14,30 @@ rotation_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-20T03:07:01Z"
+    created: "2026-12-23T21:58:35Z"
     src_mtime: 1786159371.297503
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Abudefduf saxatilis"
-      confidence: 0.997
+      confidence: 0.9961
+    - scientific: "Archosargus probatocephalus"
+      confidence: 0.0009
     - scientific: "Scarus coelestinus"
       confidence: 0.0005
-    - scientific: "Acanthurus coeruleus"
-      confidence: 0.0003
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-20T03:10:39Z"
+    created: "2026-12-23T22:02:06Z"
     src_mtime: 1786159371.297503
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
     - scientific: "Abudefduf saxatilis"
       confidence: 1.0
-    - scientific: "Thalassoma bifasciatum"
+    - scientific: "Archosargus probatocephalus"
       confidence: 0.0
-    - scientific: "Acanthurus coeruleus"
+    - scientific: "Thalassoma bifasciatum"
       confidence: 0.0
 species:
 - scientific: "Abudefduf saxatilis"
   role: "primary"
-  confidence: 0.9985
+  confidence: 0.998
   identified_by: "bioclip-2+bioclip-2.5"

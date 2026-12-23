@@ -13,28 +13,28 @@ dive_window_reviewed: true
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
-    created: "2026-12-20T03:07:01Z"
+    created: "2026-12-23T21:58:35Z"
     src_mtime: 1786157486.2601805
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
+    - scientific: "Archosargus probatocephalus"
+      confidence: 0.9504
     - scientific: "Lutjanus cyanopterus"
-      confidence: 0.4519
+      confidence: 0.0224
     - scientific: "Haemulon album"
-      confidence: 0.1875
-    - scientific: "Abudefduf saxatilis"
-      confidence: 0.0751
+      confidence: 0.0093
   bioclip-2.5:
     model: "hf-hub:imageomics/bioclip-2.5-vith14"
-    created: "2026-12-20T03:10:39Z"
+    created: "2026-12-23T22:02:06Z"
     src_mtime: 1786157486.2601805
-    vocab: "af8ae23143f9"
+    vocab: "4ef1abd0877e"
     top:
+    - scientific: "Archosargus probatocephalus"
+      confidence: 0.9795
     - scientific: "Lutjanus cyanopterus"
-      confidence: 0.5184
+      confidence: 0.0106
     - scientific: "Epinephelus striatus"
-      confidence: 0.291
-    - scientific: "Abudefduf saxatilis"
-      confidence: 0.1206
+      confidence: 0.006
 species:
 - scientific: "Archosargus probatocephalus"
   role: "primary"
