@@ -39,3 +39,6 @@ species_suggestions:
     - scientific: "Abudefduf saxatilis"
       confidence: 0.1631
 species: []
+species_reviewed:
+- "primary"
+- "secondary"

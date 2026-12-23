@@ -39,7 +39,13 @@ species_suggestions:
     - scientific: "Caranx latus"
       confidence: 0.057
 species:
-- scientific: "Xestospongia muta"
+- scientific: "Homo sapiens"
   role: "primary"
-  confidence: 0.0874
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+tags:
+- "metapicture"
+species_reviewed:
+- "primary"
+- "secondary"

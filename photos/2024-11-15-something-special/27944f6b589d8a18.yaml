@@ -37,6 +37,13 @@ species_suggestions:
       confidence: 0.0004
 species:
 - scientific: "Cephalopholis cruentata"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Myrichthys breviceps"
   role: "primary"
-  confidence: 0.4991
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

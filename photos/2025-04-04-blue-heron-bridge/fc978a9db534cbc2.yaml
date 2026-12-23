@@ -40,6 +40,13 @@ species_suggestions:
       confidence: 0.069
 species:
 - scientific: "Haemulon sciurus"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Haemulon plumierii"
   role: "primary"
-  confidence: 0.5005
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

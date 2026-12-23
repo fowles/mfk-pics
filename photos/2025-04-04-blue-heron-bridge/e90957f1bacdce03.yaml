@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Abudefduf saxatilis"
       confidence: 0.1206
 species:
-- scientific: "Lutjanus cyanopterus"
+- scientific: "Archosargus probatocephalus"
   role: "primary"
-  confidence: 0.4851
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

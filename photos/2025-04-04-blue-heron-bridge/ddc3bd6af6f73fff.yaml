@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Scarus iseri"
       confidence: 0.0828
 species:
-- scientific: "Serranus tabacarius"
+- scientific: "Canthigaster rostrata"
   role: "primary"
-  confidence: 0.193
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

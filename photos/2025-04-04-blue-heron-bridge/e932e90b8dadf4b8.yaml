@@ -36,7 +36,14 @@ species_suggestions:
     - scientific: "Abudefduf saxatilis"
       confidence: 0.0004
 species:
-- scientific: "Pomacanthus paru"
+- scientific: "Haemulon flavolineatum"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Pomacanthus arcuatus"
   role: "primary"
-  confidence: 0.9516
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
+cover: "cluster"

@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Chilomycterus antillarum"
       confidence: 0.065
 species:
-- scientific: "Chilomycterus antennatus"
+- scientific: "Osachila antillensis"
   role: "primary"
-  confidence: 0.42
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

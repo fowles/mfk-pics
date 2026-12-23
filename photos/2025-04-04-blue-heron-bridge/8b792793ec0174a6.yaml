@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Lutjanus cyanopterus"
       confidence: 0.0272
 species:
-- scientific: "Calamus calamus"
+- scientific: "Archosargus probatocephalus"
   role: "primary"
-  confidence: 0.3734
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

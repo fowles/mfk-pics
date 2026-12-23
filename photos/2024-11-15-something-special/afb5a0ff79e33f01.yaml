@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Rypticus saponaceus"
       confidence: 0.0078
 species:
-- scientific: "Mycteroperca tigris"
+- scientific: "Gymnothorax moringa"
   role: "primary"
-  confidence: 0.4625
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

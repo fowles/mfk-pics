@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Lutjanus analis"
       confidence: 0.0301
 species:
-- scientific: "Calamus calamus"
+- scientific: "Sparisoma aurofrenatum"
   role: "primary"
-  confidence: 0.4642
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

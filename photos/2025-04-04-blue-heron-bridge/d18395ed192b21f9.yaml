@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Diodon holocanthus"
       confidence: 0.1956
 species:
-- scientific: "Diodon holocanthus"
+- scientific: "Sparisoma aurofrenatum"
   role: "primary"
-  confidence: 0.5762
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

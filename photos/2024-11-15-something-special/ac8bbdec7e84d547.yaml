@@ -41,5 +41,6 @@ species_suggestions:
 species:
 - scientific: "Gymnothorax moringa"
   role: "primary"
-  confidence: 0.3003
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+culled: true

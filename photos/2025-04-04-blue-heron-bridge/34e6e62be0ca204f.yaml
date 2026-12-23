@@ -41,5 +41,8 @@ species_suggestions:
 species:
 - scientific: "Pomacanthus arcuatus"
   role: "primary"
-  confidence: 0.9832
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Octopus insularis"
       confidence: 0.1104
 species:
-- scientific: "Davidaster rubiginosus"
+- scientific: "Gymnothorax moringa"
   role: "primary"
-  confidence: 0.1908
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Chilomycterus schoepfii"
       confidence: 0.1128
 species:
-- scientific: "Cassiopea xamachana"
+- scientific: "Osachila antillensis"
   role: "primary"
-  confidence: 0.3226
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

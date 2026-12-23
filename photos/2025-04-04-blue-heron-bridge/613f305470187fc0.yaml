@@ -36,7 +36,13 @@ species_suggestions:
     - scientific: "Haemulon carbonarium"
       confidence: 0.0704
 species:
-- scientific: "Pomacanthus paru"
+- scientific: "Haemulon flavolineatum"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Pomacanthus arcuatus"
   role: "primary"
-  confidence: 0.5574
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
