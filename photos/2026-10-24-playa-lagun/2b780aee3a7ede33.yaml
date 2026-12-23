@@ -1,4 +1,4 @@
-date: "2026-10-24 12:35:13"
+date: "2026-10-24 12:35:41"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "Playa Lagun"
@@ -41,3 +41,4 @@ species_suggestions:
     - scientific: "Rypticus saponaceus"
       confidence: 0.0061
 video_start_anchored: true
+date_reviewed: true

@@ -1,4 +1,4 @@
-date: "2026-10-24 12:20:01"
+date: "2026-10-24 12:20:29"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "Playa Lagun"
@@ -39,3 +39,4 @@ species:
   identified_by: "human"
   confirmed_from: "bioclip-2+bioclip-2.5"
 culled: true
+date_reviewed: true

@@ -1,4 +1,4 @@
-date: "2026-10-25 15:34:27"
+date: "2026-10-25 15:34:55"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "Habitat"
@@ -47,3 +47,4 @@ species_reviewed:
 - "primary"
 - "secondary"
 video_start_anchored: true
+date_reviewed: true

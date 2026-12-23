@@ -1,4 +1,4 @@
-date: "2026-10-24 12:51:50"
+date: "2026-10-24 12:52:18"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "Playa Lagun"
@@ -46,3 +46,4 @@ species_suggestions:
     - scientific: "Sepioteuthis sepioidea"
       confidence: 0.1475
 video_start_anchored: true
+date_reviewed: true

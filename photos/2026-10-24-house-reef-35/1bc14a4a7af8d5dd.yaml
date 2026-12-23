@@ -1,4 +1,4 @@
-date: "2026-10-24 18:05:29"
+date: "2026-10-24 18:05:57"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "House Reef 35"
@@ -40,3 +40,4 @@ species_suggestions:
       scientific: "Orbicella annularis"
       confidence: 0.6282
 culled: true
+date_reviewed: true

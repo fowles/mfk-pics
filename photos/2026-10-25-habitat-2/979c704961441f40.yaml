@@ -1,4 +1,4 @@
-date: "2026-10-25 16:04:02"
+date: "2026-10-25 16:04:30"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "Habitat"
@@ -42,3 +42,4 @@ species:
   confidence: 0.2376
   identified_by: "bioclip-2+bioclip-2.5"
 culled: true
+date_reviewed: true

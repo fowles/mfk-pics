@@ -1,4 +1,4 @@
-date: "2026-10-24 16:58:41"
+date: "2026-10-24 16:59:09"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "House Reef 35"
@@ -38,3 +38,4 @@ culled: true
 species_reviewed:
 - "primary"
 - "secondary"
+date_reviewed: true

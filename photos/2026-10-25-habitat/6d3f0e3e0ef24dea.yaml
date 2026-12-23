@@ -1,4 +1,4 @@
-date: "2026-10-25 12:40:04"
+date: "2026-10-25 12:40:32"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "Habitat"
@@ -40,3 +40,4 @@ species_suggestions:
       scientific: "Antillogorgia americana"
       confidence: 0.7384
 culled: true
+date_reviewed: true

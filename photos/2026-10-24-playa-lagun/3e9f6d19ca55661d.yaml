@@ -1,4 +1,4 @@
-date: "2026-10-24 11:51:15"
+date: "2026-10-24 11:51:43"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "Playa Lagun"
@@ -41,3 +41,4 @@ species_suggestions:
     - scientific: "Malacanthus plumieri"
       confidence: 0.0
 video_start_anchored: true
+date_reviewed: true

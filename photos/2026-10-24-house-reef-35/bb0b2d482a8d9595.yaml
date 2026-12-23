@@ -1,4 +1,4 @@
-date: "2026-10-24 17:46:30"
+date: "2026-10-24 17:46:58"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "House Reef 35"
@@ -41,3 +41,4 @@ species_suggestions:
     - scientific: "Caretta caretta"
       confidence: 0.0
 video_start_anchored: true
+date_reviewed: true

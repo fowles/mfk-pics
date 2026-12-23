@@ -1,4 +1,4 @@
-date: "2026-10-24 17:19:16"
+date: "2026-10-24 17:19:44"
 location: "Curaçao"
 location_source: "dive_site"
 dive_site: "House Reef 35"
@@ -39,3 +39,4 @@ species:
   confidence: 0.1845
   identified_by: "bioclip-2+bioclip-2.5"
 culled: true
+date_reviewed: true
