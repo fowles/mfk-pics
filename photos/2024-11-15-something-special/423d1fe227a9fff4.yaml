@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Sparisoma viride"
       confidence: 0.1628
 species:
-- scientific: "Scarus taeniopterus"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.2503
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

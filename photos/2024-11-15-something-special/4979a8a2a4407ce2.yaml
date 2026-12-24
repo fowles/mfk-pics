@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Diodon hystrix"
       confidence: 0.039
 species:
-- scientific: "Enchelycore carychroa"
+- scientific: "Octopus insularis"
   role: "primary"
-  confidence: 0.2291
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

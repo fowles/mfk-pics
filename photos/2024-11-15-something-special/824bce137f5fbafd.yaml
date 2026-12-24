@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Canthidermis sufflamen"
       confidence: 0.1615
 species:
-- scientific: "Aluterus scriptus"
+- scientific: "Acanthostracion polygonius"
   role: "primary"
-  confidence: 0.2127
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Scarus vetula"
       confidence: 0.086
 species:
-- scientific: "Aulostomus maculatus"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.378
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

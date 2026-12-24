@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Enchelycore carychroa"
       confidence: 0.0286
 species:
-- scientific: "Gymnothorax vicinus"
+- scientific: "Octopus insularis"
   role: "primary"
-  confidence: 0.4347
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

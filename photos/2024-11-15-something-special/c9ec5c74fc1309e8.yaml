@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Lactophrys bicaudalis"
       confidence: 0.0481
 species:
-- scientific: "Diodon holocanthus"
+- scientific: "Lactophrys triqueter"
   role: "primary"
-  confidence: 0.3808
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
