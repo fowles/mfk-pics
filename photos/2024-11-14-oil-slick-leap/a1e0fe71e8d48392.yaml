@@ -47,3 +47,4 @@ rotation_applied: 270
 species_reviewed:
 - "primary"
 - "secondary"
+culled: true

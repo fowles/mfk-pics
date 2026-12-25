@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Mycteroperca venenosa"
       confidence: 0.007
 species:
-- scientific: "Lutjanus cyanopterus"
+- scientific: "Diodon hystrix"
   role: "primary"
-  confidence: 0.502
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

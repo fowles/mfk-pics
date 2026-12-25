@@ -36,7 +36,11 @@ species_suggestions:
     - scientific: "Callyspongia plicifera"
       confidence: 0.0058
 species:
-- scientific: "Erythropodium caribaeorum"
+- scientific: "Homo sapiens"
   role: "primary"
-  confidence: 0.2753
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

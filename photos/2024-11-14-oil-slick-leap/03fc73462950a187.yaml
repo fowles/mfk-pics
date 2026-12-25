@@ -36,7 +36,11 @@ species_suggestions:
     - scientific: "Mobula birostris"
       confidence: 0.0049
 species:
-- scientific: "Rhincodon typus"
+- scientific: "Homo sapiens"
   role: "primary"
-  confidence: 0.4779
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

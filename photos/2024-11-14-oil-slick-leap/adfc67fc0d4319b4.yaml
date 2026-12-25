@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Acanthostracion polygonius"
       confidence: 0.0285
 species:
-- scientific: "Acanthostracion quadricornis"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.448
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

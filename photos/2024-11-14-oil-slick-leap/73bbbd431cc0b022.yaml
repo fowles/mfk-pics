@@ -39,7 +39,13 @@ species_suggestions:
     - scientific: "Halichoeres garnoti"
       confidence: 0.0388
 species:
-- scientific: "Scarus taeniopterus"
+- scientific: "Haemulon sciurus"
   role: "primary"
-  confidence: 0.3015
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Scarus taeniopterus"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

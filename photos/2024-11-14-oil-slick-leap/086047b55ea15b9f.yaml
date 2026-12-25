@@ -41,4 +41,13 @@ species_suggestions:
     absorbed_by:
       scientific: "Gorgonia ventalina"
       confidence: 0.3613
-species: []
+species:
+- scientific: "Homo sapiens"
+  role: "primary"
+  identified_by: "human"
+  person:
+  - "Jane Bulnes-Fowles"
+  - "Alice Watson"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -35,3 +35,4 @@ species_suggestions:
       scientific: "Gorgonia ventalina"
       confidence: 0.6067
 species: []
+culled: true

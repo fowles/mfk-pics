@@ -41,5 +41,13 @@ species_suggestions:
 species:
 - scientific: "Chromis multilineata"
   role: "primary"
-  confidence: 0.3703
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

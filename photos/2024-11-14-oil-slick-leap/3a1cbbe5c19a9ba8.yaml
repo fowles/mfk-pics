@@ -39,7 +39,12 @@ species_suggestions:
     - scientific: "Echeneis naucrates"
       confidence: 0.0645
 species:
-- scientific: "Eretmochelys imbricata"
+- scientific: "Homo sapiens"
   role: "primary"
-  confidence: 0.3763
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  person:
+  - "Jane Bulnes-Fowles"
+  - "Alice Watson"
+species_reviewed:
+- "primary"
+- "secondary"

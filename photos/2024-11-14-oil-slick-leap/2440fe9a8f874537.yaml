@@ -36,7 +36,16 @@ species_suggestions:
     - scientific: "Heteropriacanthus cruentatus"
       confidence: 0.033
 species:
-- scientific: "Mycteroperca tigris"
+- scientific: "Lactophrys bicaudalis"
   role: "primary"
-  confidence: 0.2872
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+tags:
+- "metapicture"
+species_reviewed:
+- "primary"
+- "secondary"

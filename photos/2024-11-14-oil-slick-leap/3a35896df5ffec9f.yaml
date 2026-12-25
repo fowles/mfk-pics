@@ -32,7 +32,11 @@ species_suggestions:
     - scientific: "Tripneustes ventricosus"
       confidence: 0.061
 species:
-- scientific: "Acropora palmata"
+- scientific: "Homo sapiens"
   role: "primary"
-  confidence: 0.1437
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -44,3 +44,4 @@ species_suggestions:
     absorbed_by:
       scientific: "Eusmilia fastigiata"
       confidence: 0.317
+culled: true

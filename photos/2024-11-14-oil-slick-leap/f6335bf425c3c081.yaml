@@ -36,7 +36,12 @@ species_suggestions:
     - scientific: "Callyspongia plicifera"
       confidence: 0.0875
 species:
-- scientific: "Mobula birostris"
+- scientific: "Homo sapiens"
   role: "primary"
-  confidence: 0.2835
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+species_reviewed:
+- "primary"
+- "secondary"
+cover: "cluster"

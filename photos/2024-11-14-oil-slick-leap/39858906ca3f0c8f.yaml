@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Balistes vetula"
       confidence: 0.0456
 species:
-- scientific: "Acanthurus coeruleus"
+- scientific: "Acanthurus chirurgus"
   role: "primary"
-  confidence: 0.3738
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
