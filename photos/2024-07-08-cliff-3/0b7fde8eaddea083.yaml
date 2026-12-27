@@ -38,8 +38,11 @@ species_suggestions:
 species:
 - scientific: "Myrichthys breviceps"
   role: "primary"
-  confidence: 0.999
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
 corrections:
 - "dicam"
 - "hue-shift-clarity"
+species_reviewed:
+- "primary"
+- "secondary"

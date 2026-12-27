@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Astrophyton muricatum"
       confidence: 0.0307
 species:
-- scientific: "Monacanthus tuckeri"
+- scientific: "Hermodice carunculata"
   role: "primary"
-  confidence: 0.254
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

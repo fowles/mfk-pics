@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Kyphosus vaigiensis"
       confidence: 0.0733
 species:
-- scientific: "Lutjanus mahogoni"
+- scientific: "Acanthostracion polygonius"
   role: "primary"
-  confidence: 0.2249
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
