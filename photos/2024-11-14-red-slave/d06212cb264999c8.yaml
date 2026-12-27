@@ -36,7 +36,18 @@ species_suggestions:
     - scientific: "Carangoides bartholomaei"
       confidence: 0.0263
 species:
-- scientific: "Caranx ruber"
+- scientific: "Myrichthys breviceps"
   role: "primary"
-  confidence: 0.6414
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Cephalopholis fulva"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Caranx ruber"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
+cover: "cluster"

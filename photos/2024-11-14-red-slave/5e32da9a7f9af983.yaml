@@ -36,7 +36,14 @@ species_suggestions:
     - scientific: "Acanthostracion polygonius"
       confidence: 0.0235
 species:
-- scientific: "Caranx ruber"
+- scientific: "Myrichthys breviceps"
   role: "primary"
-  confidence: 0.5473
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+- scientific: "Caranx ruber"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

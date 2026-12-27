@@ -38,6 +38,12 @@ species_suggestions:
 species:
 - scientific: "Myrichthys breviceps"
   role: "primary"
-  confidence: 0.9848
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Caranx ruber"
+  role: "secondary"
+  identified_by: "human"
 rotation_reviewed: true
+species_reviewed:
+- "primary"
+- "secondary"

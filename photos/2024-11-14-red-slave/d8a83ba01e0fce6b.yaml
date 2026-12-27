@@ -36,7 +36,16 @@ species_suggestions:
     - scientific: "Halichoeres radiatus"
       confidence: 0.0
 species:
+- scientific: "Caranx ruber"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Cephalopholis fulva"
+  role: "secondary"
+  identified_by: "human"
 - scientific: "Myrichthys breviceps"
   role: "primary"
-  confidence: 0.9909
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

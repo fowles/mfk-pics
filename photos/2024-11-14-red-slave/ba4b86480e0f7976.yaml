@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Caranx crysos"
       confidence: 0.003
 species:
-- scientific: "Decapterus macarellus"
+- scientific: "Caranx latus"
   role: "primary"
-  confidence: 0.551
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

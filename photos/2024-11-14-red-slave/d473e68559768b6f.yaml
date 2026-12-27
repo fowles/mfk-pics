@@ -36,7 +36,16 @@ species_suggestions:
     - scientific: "Anisotremus virginicus"
       confidence: 0.0795
 species:
-- scientific: "Sparisoma amplum"
+- scientific: "Cantherhines macrocerus"
   role: "primary"
-  confidence: 0.3031
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+tags:
+- "metapicture"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Halichoeres garnoti"
       confidence: 0.0098
 species:
-- scientific: "Malacanthus plumieri"
+- scientific: "Xyrichtys martinicensis"
   role: "primary"
-  confidence: 0.6406
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

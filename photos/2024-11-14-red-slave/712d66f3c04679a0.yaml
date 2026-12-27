@@ -39,7 +39,11 @@ species_suggestions:
     - scientific: "Chelonia mydas"
       confidence: 0.053
 species:
-- scientific: "Aetobatus narinari"
+- scientific: "Chelonia mydas"
   role: "primary"
-  confidence: 0.4361
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
+cluster: "start"

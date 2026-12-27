@@ -36,7 +36,15 @@ species_suggestions:
     - scientific: "Octopus insularis"
       confidence: 0.0288
 species:
-- scientific: "Gymnothorax moringa"
+- scientific: "Myrichthys breviceps"
   role: "primary"
-  confidence: 0.4298
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Caranx ruber"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Cephalopholis fulva"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -36,7 +36,12 @@ species_suggestions:
     - scientific: "Scarus coeruleus"
       confidence: 0.0923
 species:
-- scientific: "Scarus coelestinus"
+- scientific: "Scarus coeruleus"
   role: "primary"
-  confidence: 0.3497
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
+tags:
+- "pooping"

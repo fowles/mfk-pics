@@ -10,7 +10,7 @@ lon: -68.2513754
 gps_source: "dive_site"
 date_reviewed: true
 dive_window_reviewed: true
-rotation_applied: 180
+rotation_applied: 90
 species_suggestions:
   bioclip-2:
     model: "hf-hub:imageomics/bioclip-2"
@@ -39,5 +39,15 @@ species_suggestions:
 species:
 - scientific: "Myrichthys breviceps"
   role: "primary"
-  confidence: 0.9958
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Caranx ruber"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Cephalopholis fulva"
+  role: "secondary"
+  identified_by: "human"
+cluster: "start"
+species_reviewed:
+- "primary"
+- "secondary"

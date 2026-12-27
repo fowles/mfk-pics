@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Scarus vetula"
       confidence: 0.0116
 species:
-- scientific: "Scarus coelestinus"
+- scientific: "Scarus coeruleus"
   role: "primary"
-  confidence: 0.5262
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

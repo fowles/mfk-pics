@@ -36,7 +36,16 @@ species_suggestions:
     - scientific: "Alectis ciliaris"
       confidence: 0.1799
 species:
-- scientific: "Carangoides bartholomaei"
+- scientific: "Chelonia mydas"
   role: "primary"
-  confidence: 0.1595
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+  person:
+  - "Matthew Kulukundis"
+tags:
+- "metapicture"
+species_reviewed:
+- "primary"
+- "secondary"

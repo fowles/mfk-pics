@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Caranx ruber"
       confidence: 0.0018
 species:
-- scientific: "Caranx crysos"
+- scientific: "Caranx latus"
   role: "primary"
-  confidence: 0.6725
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

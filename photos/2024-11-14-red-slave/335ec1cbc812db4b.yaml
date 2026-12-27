@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Anisotremus surinamensis"
       confidence: 0.1272
 species:
-- scientific: "Sepioteuthis sepioidea"
+- scientific: "Xyrichtys martinicensis"
   role: "primary"
-  confidence: 0.1637
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

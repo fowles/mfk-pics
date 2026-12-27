@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Anisotremus virginicus"
       confidence: 0.0431
 species:
-- scientific: "Ocyurus chrysurus"
+- scientific: "Lutjanus apodus"
   role: "primary"
-  confidence: 0.4186
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Cyphoma gibbosum"
       confidence: 0.0287
 species:
-- scientific: "Monacanthus tuckeri"
+- scientific: "Astrophyton muricatum"
   role: "primary"
-  confidence: 0.4335
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

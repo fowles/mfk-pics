@@ -37,7 +37,13 @@ species_suggestions:
     - scientific: "Clepticus parrae"
       confidence: 0.0309
 species:
-- scientific: "Chromis multilineata"
+- scientific: "Diodon hystrix"
   role: "primary"
-  confidence: 0.4118
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Chromis multilineata"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

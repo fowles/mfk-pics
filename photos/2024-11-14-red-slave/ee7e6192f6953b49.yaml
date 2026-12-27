@@ -46,3 +46,4 @@ species:
 corrections:
 - "channel-stretch"
 - "hue-shift-clarity"
+culled: true

@@ -37,7 +37,9 @@ species_suggestions:
     - scientific: "Gymnothorax miliaris"
       confidence: 0.0375
 species:
-- scientific: "Gymnothorax funebris"
+- scientific: "Cantherhines macrocerus"
   role: "primary"
-  confidence: 0.3661
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

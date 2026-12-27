@@ -42,3 +42,4 @@ species_suggestions:
       scientific: "Clavelina picta"
       confidence: 0.7266
 species: []
+culled: true

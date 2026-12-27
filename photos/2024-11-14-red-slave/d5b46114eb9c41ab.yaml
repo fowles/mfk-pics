@@ -43,3 +43,4 @@ species:
 corrections:
 - "dicam"
 - "hue-shift-clarity"
+culled: true

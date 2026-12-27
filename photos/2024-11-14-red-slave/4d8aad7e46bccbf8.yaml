@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Atherinomorus stipes"
       confidence: 0.0873
 species:
-- scientific: "Jenkinsia lamprotaenia"
+- scientific: "Xyrichtys martinicensis"
   role: "primary"
-  confidence: 0.3917
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

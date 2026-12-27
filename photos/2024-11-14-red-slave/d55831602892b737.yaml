@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Seriola rivoliana"
       confidence: 0.0002
 species:
-- scientific: "Carangoides bartholomaei"
+- scientific: "Caranx ruber"
   role: "primary"
-  confidence: 0.8156
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

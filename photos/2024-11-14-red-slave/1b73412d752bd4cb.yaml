@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Scarus coeruleus"
       confidence: 0.0022
 species:
-- scientific: "Scomberomorus regalis"
+- scientific: "Sphyraena barracuda"
   role: "primary"
-  confidence: 0.3366
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

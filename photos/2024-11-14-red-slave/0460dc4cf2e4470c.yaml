@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Sphyrna lewini"
       confidence: 0.0503
 species:
-- scientific: "Sphyrna mokarran"
+- scientific: "Chelonia mydas"
   role: "primary"
-  confidence: 0.4248
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"
