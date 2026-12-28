@@ -36,7 +36,11 @@ species_suggestions:
     - scientific: "Mycteroperca tigris"
       confidence: 0.0427
 species:
-- scientific: "Lutjanus cyanopterus"
+- scientific: "Mycteroperca tigris"
   role: "primary"
-  confidence: 0.5334
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

@@ -36,7 +36,13 @@ species_suggestions:
     - scientific: "Sparisoma viride"
       confidence: 0.0517
 species:
-- scientific: "Bodianus rufus"
+- scientific: "Aluterus scriptus"
   role: "primary"
-  confidence: 0.4114
-  identified_by: "bioclip-2"
+  identified_by: "human"
+- scientific: "Lutjanus apodus"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Cantherhines macrocerus"
       confidence: 0.2962
 species:
-- scientific: "Holacanthus ciliaris"
+- scientific: "Cantherhines macrocerus"
   role: "primary"
-  confidence: 0.2704
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

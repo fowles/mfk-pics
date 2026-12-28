@@ -38,5 +38,10 @@ species_suggestions:
 species:
 - scientific: "Cantherhines macrocerus"
   role: "primary"
-  confidence: 0.9996
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+cluster: "start"
+cover: "species"
+species_reviewed:
+- "primary"
+- "secondary"

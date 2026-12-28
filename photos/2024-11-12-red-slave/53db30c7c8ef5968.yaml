@@ -42,3 +42,6 @@ species_suggestions:
       scientific: "Gorgonia ventalina"
       confidence: 0.72
 species: []
+species_reviewed:
+- "primary"
+- "secondary"

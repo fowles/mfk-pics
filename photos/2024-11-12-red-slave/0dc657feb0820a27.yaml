@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Pterois volitans"
       confidence: 0.0395
 species:
-- scientific: "Cephalopholis cruentata"
+- scientific: "Mycteroperca venenosa"
   role: "primary"
-  confidence: 0.4472
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

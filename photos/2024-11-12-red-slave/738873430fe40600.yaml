@@ -37,7 +37,9 @@ species_suggestions:
     - scientific: "Sparisoma aurofrenatum"
       confidence: 0.086
 species:
-- scientific: "Gymnothorax funebris"
+- scientific: "Scorpaena plumieri"
   role: "primary"
-  confidence: 0.1336
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
