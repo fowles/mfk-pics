@@ -39,7 +39,13 @@ species_suggestions:
     - scientific: "Aluterus scriptus"
       confidence: 0.0027
 species:
-- scientific: "Rhincodon typus"
+- scientific: "Homo sapiens"
   role: "primary"
-  confidence: 0.5197
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  person:
+  - "Delia Kulukundis"
+tags:
+- "heart"
+species_reviewed:
+- "primary"
+- "secondary"

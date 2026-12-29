@@ -41,8 +41,11 @@ species_suggestions:
 species:
 - scientific: "Chromis multilineata"
   role: "primary"
-  confidence: 0.5982
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
 corrections:
 - "hue-shift"
 - "hue-shift-clarity"
+species_reviewed:
+- "primary"
+- "secondary"

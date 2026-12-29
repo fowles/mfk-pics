@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Centropyge argi"
       confidence: 0.1298
 species:
-- scientific: "Holacanthus ciliaris"
+- scientific: "Melichthys niger"
   role: "primary"
-  confidence: 0.3367
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -39,7 +39,13 @@ species_suggestions:
     - scientific: "Lactophrys triqueter"
       confidence: 0.0607
 species:
-- scientific: "Anisotremus surinamensis"
+- scientific: "Diodon hystrix"
   role: "primary"
-  confidence: 0.2984
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Diodon holocanthus"
+  role: "secondary"
+  identified_by: "human"
+culled: true
+species_reviewed:
+- "primary"
+- "secondary"

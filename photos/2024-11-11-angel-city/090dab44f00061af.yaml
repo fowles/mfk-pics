@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Melichthys niger"
       confidence: 0.2086
 species:
-- scientific: "Cantherhines pullus"
+- scientific: "Melichthys niger"
   role: "primary"
-  confidence: 0.2571
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -44,4 +44,13 @@ species_suggestions:
     absorbed_by:
       scientific: "Orbicella faveolata"
       confidence: 0.4487
-species: []
+species:
+- scientific: "Diodon holocanthus"
+  role: "primary"
+  identified_by: "human"
+- scientific: "Diodon hystrix"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

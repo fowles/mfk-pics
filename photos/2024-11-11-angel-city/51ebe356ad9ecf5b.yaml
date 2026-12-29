@@ -39,7 +39,12 @@ species_suggestions:
     - scientific: "Acanthostracion polygonius"
       confidence: 0.0741
 species:
-- scientific: "Chromis multilineata"
+- scientific: "Diodon hystrix"
   role: "primary"
-  confidence: 0.1805
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+- scientific: "Diodon holocanthus"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -42,3 +42,4 @@ species_suggestions:
       scientific: "Orbicella annularis"
       confidence: 0.7714
 species: []
+culled: true

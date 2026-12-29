@@ -42,3 +42,4 @@ species_suggestions:
       scientific: "Orbicella faveolata"
       confidence: 0.4582
 species: []
+culled: true
