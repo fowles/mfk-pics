@@ -36,8 +36,11 @@ species_suggestions:
     - scientific: "Echeneis naucrates"
       confidence: 0.1042
 species:
-- scientific: "Caranx ruber"
+- scientific: "Hypanus americanus"
   role: "primary"
+  identified_by: "human"
+- scientific: "Caranx ruber"
+  role: "secondary"
   identified_by: "human"
   confirmed_from: "bioclip-2+bioclip-2.5"
 - scientific: "Gerres cinereus"

@@ -36,10 +36,9 @@ species_suggestions:
     - scientific: "Carcharhinus limbatus"
       confidence: 0.0
 species:
-- scientific: "Triaenodon obesus"
+- scientific: "Carcharhinus melanopterus"
   role: "primary"
   identified_by: "human"
-  confirmed_from: "bioclip"
   reviewed_by: "matt"
 species_reviewed:
 - "primary"

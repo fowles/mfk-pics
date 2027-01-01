@@ -39,10 +39,9 @@ species_suggestions:
     - scientific: "Megalops atlanticus"
       confidence: 0.0677
 species:
-- scientific: "Scomberomorus regalis"
+- scientific: "Megalops atlanticus"
   role: "primary"
   identified_by: "human"
-  confirmed_from: "bioclip-2"
 - scientific: "Caranx ruber"
   role: "secondary"
   identified_by: "human"

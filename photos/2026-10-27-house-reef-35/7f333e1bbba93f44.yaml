@@ -34,10 +34,9 @@ species_suggestions:
     - scientific: "Gymnothorax vicinus"
       confidence: 0.0218
 species:
-- scientific: "Enchelycore carychroa"
+- scientific: "Gymnothorax miliaris"
   role: "primary"
   identified_by: "human"
-  confirmed_from: "bioclip-2+bioclip-2.5"
 species_reviewed:
 - "primary"
 - "secondary"
