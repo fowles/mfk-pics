@@ -39,7 +39,12 @@ species_suggestions:
     - scientific: "Epinephelus guttatus"
       confidence: 0.0828
 species:
-- scientific: "Haemulon macrostomum"
+- scientific: "Cantherhines pullus"
   role: "primary"
-  confidence: 0.2435
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Lutjanus apodus"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

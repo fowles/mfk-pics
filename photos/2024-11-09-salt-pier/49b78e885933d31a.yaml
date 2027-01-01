@@ -41,8 +41,11 @@ species_suggestions:
 species:
 - scientific: "Chelonia mydas"
   role: "primary"
-  confidence: 0.9745
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
 corrections:
 - "hue-shift"
 - "hue-shift-clarity"
+species_reviewed:
+- "primary"
+- "secondary"

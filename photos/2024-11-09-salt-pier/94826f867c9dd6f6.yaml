@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Eretmochelys imbricata"
       confidence: 0.0317
 species:
-- scientific: "Diodon holocanthus"
+- scientific: "Diodon hystrix"
   role: "primary"
-  confidence: 0.3688
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

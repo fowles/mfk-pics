@@ -39,7 +39,19 @@ species_suggestions:
     - scientific: "Ocyurus chrysurus"
       confidence: 0.0184
 species:
-- scientific: "Haemulon aurolineatum"
+- scientific: "Haemulon chrysargyreum"
   role: "primary"
-  confidence: 0.4709
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Holacanthus ciliaris"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Abudefduf saxatilis"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Lutjanus apodus"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

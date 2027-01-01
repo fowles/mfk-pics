@@ -39,7 +39,11 @@ species_suggestions:
     - scientific: "Halichoeres maculipinna"
       confidence: 0.1528
 species:
-- scientific: "Monacanthus tuckeri"
+- scientific: "Canthigaster rostrata"
   role: "primary"
-  confidence: 0.1922
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"
+cluster: "start"

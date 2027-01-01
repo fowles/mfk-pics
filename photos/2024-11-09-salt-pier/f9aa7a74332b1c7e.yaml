@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Dendrogyra cylindrus"
       confidence: 0.0747
 species:
-- scientific: "Dendrogyra cylindrus"
+- scientific: "Rypticus saponaceus"
   role: "primary"
-  confidence: 0.3738
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

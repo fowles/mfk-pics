@@ -36,7 +36,16 @@ species_suggestions:
     - scientific: "Haemulon album"
       confidence: 0.1627
 species:
-- scientific: "Haemulon aurolineatum"
+- scientific: "Lutjanus mahogoni"
   role: "primary"
-  confidence: 0.4519
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Lutjanus apodus"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Holacanthus tricolor"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

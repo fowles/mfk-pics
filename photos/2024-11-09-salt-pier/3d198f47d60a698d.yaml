@@ -44,3 +44,11 @@ species_suggestions:
     absorbed_by:
       scientific: "Antillogorgia americana"
       confidence: 0.6413
+species:
+- scientific: "Halichoeres radiatus"
+  role: "primary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

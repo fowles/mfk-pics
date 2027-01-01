@@ -36,7 +36,22 @@ species_suggestions:
     - scientific: "Galeocerdo cuvier"
       confidence: 0.0743
 species:
-- scientific: "Scomberomorus regalis"
+- scientific: "Megalops atlanticus"
   role: "primary"
-  confidence: 0.2997
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Lutjanus mahogoni"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Homo sapiens"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Lutjanus apodus"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Abudefduf saxatilis"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

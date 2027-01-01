@@ -42,7 +42,9 @@ species_suggestions:
       scientific: "Millepora alcicornis"
       confidence: 0.1585
 species:
-- scientific: "Aplysina archeri"
+- scientific: "Canthigaster rostrata"
   role: "primary"
-  confidence: 0.1648
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

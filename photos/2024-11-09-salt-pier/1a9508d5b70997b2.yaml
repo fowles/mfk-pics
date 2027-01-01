@@ -36,7 +36,9 @@ species_suggestions:
     - scientific: "Mulloidichthys martinicus"
       confidence: 0.0405
 species:
-- scientific: "Haemulon aurolineatum"
+- scientific: "Lutjanus mahogoni"
   role: "primary"
-  confidence: 0.5018
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

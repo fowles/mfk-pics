@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Scomberomorus regalis"
       confidence: 0.158
 species:
-- scientific: "Decapterus macarellus"
+- scientific: "Diodon hystrix"
   role: "primary"
-  confidence: 0.303
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

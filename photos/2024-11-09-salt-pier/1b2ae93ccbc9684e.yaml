@@ -42,3 +42,6 @@ species_suggestions:
       scientific: "Cirrhipathes leutkeni"
       confidence: 0.3013
 species: []
+species_reviewed:
+- "primary"
+- "secondary"

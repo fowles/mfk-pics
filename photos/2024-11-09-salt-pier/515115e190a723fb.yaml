@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Cantherhines pullus"
       confidence: 0.0316
 species:
-- scientific: "Equetus punctatus"
+- scientific: "Scorpaena plumieri"
   role: "primary"
-  confidence: 0.425
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

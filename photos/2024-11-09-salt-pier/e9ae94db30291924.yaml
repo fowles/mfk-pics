@@ -40,7 +40,15 @@ species_suggestions:
     - scientific: "Microspathodon chrysurus"
       confidence: 0.1622
 species:
-- scientific: "Halichoeres garnoti"
+- scientific: "Cantherhines pullus"
   role: "primary"
-  confidence: 0.1734
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Halichoeres radiatus"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Canthigaster rostrata"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

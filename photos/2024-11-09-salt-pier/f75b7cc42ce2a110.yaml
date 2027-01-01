@@ -39,7 +39,13 @@ species_suggestions:
     - scientific: "Scarus iseri"
       confidence: 0.0169
 species:
-- scientific: "Ocyurus chrysurus"
+- scientific: "Holacanthus ciliaris"
   role: "primary"
-  confidence: 0.4401
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Abudefduf saxatilis"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"

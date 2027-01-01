@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Davidaster rubiginosus"
       confidence: 0.0531
 species:
-- scientific: "Enchelycore carychroa"
+- scientific: "Lactophrys bicaudalis"
   role: "primary"
-  confidence: 0.2052
-  identified_by: "bioclip-2"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

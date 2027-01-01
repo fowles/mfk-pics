@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Acanthurus coeruleus"
       confidence: 0.0378
 species:
-- scientific: "Aplysina archeri"
+- scientific: "Acanthostracion polygonius"
   role: "primary"
-  confidence: 0.5169
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

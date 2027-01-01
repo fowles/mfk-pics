@@ -45,3 +45,4 @@ species_suggestions:
       scientific: "Millepora complanata"
       confidence: 0.9965
 species: []
+culled: true

@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Halichoeres garnoti"
       confidence: 0.1338
 species:
-- scientific: "Chaetodon capistratus"
+- scientific: "Gymnothorax miliaris"
   role: "primary"
-  confidence: 0.1109
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

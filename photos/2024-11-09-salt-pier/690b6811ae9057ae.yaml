@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Stegastes adustus"
       confidence: 0.0777
 species:
-- scientific: "Gymnothorax funebris"
+- scientific: "Gymnothorax miliaris"
   role: "primary"
-  confidence: 0.2764
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

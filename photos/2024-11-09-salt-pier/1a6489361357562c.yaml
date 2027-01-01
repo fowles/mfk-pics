@@ -36,7 +36,10 @@ species_suggestions:
     - scientific: "Panulirus argus"
       confidence: 0.0093
 species:
-- scientific: "Aulostomus maculatus"
+- scientific: "Serranus tigrinus"
   role: "primary"
-  confidence: 0.6268
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

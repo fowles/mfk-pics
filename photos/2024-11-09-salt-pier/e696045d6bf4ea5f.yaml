@@ -37,7 +37,13 @@ species_suggestions:
     - scientific: "Thalassoma bifasciatum"
       confidence: 0.0275
 species:
-- scientific: "Aplysina archeri"
+- scientific: "Acanthostracion polygonius"
   role: "primary"
-  confidence: 0.1583
-  identified_by: "bioclip-2"
+  identified_by: "human"
+- scientific: "Holacanthus tricolor"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

@@ -42,7 +42,9 @@ species_suggestions:
       scientific: "Aplysina fistularis"
       confidence: 0.6546
 species:
-- scientific: "Dendrogyra cylindrus"
+- scientific: "Rypticus saponaceus"
   role: "primary"
-  confidence: 0.3368
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

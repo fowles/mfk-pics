@@ -39,7 +39,9 @@ species_suggestions:
     - scientific: "Thalassoma bifasciatum"
       confidence: 0.2358
 species:
-- scientific: "Aplysina archeri"
+- scientific: "Canthigaster rostrata"
   role: "primary"
-  confidence: 0.2787
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

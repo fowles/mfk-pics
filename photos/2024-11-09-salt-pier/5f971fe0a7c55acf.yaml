@@ -39,7 +39,18 @@ species_suggestions:
     - scientific: "Haemulon carbonarium"
       confidence: 0.0053
 species:
-- scientific: "Haemulon chrysargyreum"
+- scientific: "Holacanthus ciliaris"
   role: "primary"
-  confidence: 0.4646
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+- scientific: "Haemulon chrysargyreum"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Abudefduf saxatilis"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

@@ -39,7 +39,16 @@ species_suggestions:
     - scientific: "Mulloidichthys martinicus"
       confidence: 0.0006
 species:
-- scientific: "Haemulon aurolineatum"
+- scientific: "Haemulon chrysargyreum"
   role: "primary"
-  confidence: 0.9309
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Holacanthus ciliaris"
+  role: "secondary"
+  identified_by: "human"
+- scientific: "Lutjanus apodus"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

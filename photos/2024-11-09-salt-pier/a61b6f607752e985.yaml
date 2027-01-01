@@ -39,7 +39,10 @@ species_suggestions:
     - scientific: "Sparisoma amplum"
       confidence: 0.0856
 species:
-- scientific: "Scarus coeruleus"
+- scientific: "Halichoeres radiatus"
   role: "primary"
-  confidence: 0.2809
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

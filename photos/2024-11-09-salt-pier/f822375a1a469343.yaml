@@ -39,7 +39,11 @@ species_suggestions:
     - scientific: "Lactophrys bicaudalis"
       confidence: 0.0343
 species:
-- scientific: "Balistes vetula"
+- scientific: "Canthidermis sufflamen"
   role: "primary"
-  confidence: 0.2969
-  identified_by: "bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+species_reviewed:
+- "primary"
+- "secondary"
+cover: "cluster | dive"

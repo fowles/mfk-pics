@@ -41,5 +41,16 @@ species_suggestions:
 species:
 - scientific: "Haemulon chrysargyreum"
   role: "primary"
-  confidence: 0.9359
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Mulloidichthys martinicus"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
+- scientific: "Holacanthus ciliaris"
+  role: "secondary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"
+cluster: "start"
