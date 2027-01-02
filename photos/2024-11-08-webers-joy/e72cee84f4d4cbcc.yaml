@@ -38,8 +38,7 @@ species_suggestions:
       confidence: 0.0089
     - scientific: "Spirobranchus giganteus"
       confidence: 0.0011
-species:
-- scientific: "Erythropodium caribaeorum"
-  role: "primary"
-  confidence: 0.6126
-  identified_by: "bioclip-2+bioclip-2.5"
+species: []
+species_reviewed:
+- "primary"
+- "secondary"

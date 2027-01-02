@@ -39,3 +39,4 @@ species_suggestions:
       scientific: "Antillogorgia americana"
       confidence: 0.9641
 species: []
+culled: true

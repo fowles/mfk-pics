@@ -36,8 +36,7 @@ species_suggestions:
       confidence: 0.0957
     - scientific: "Aplysina archeri"
       confidence: 0.0829
-species:
-- scientific: "Callyspongia plicifera"
-  role: "primary"
-  confidence: 0.2866
-  identified_by: "bioclip-2"
+species: []
+species_reviewed:
+- "primary"
+- "secondary"

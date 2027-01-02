@@ -39,3 +39,6 @@ species_suggestions:
       scientific: "Acropora cervicornis"
       confidence: 0.9273
 species: []
+species_reviewed:
+- "primary"
+- "secondary"

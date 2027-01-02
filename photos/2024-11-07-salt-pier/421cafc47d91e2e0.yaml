@@ -35,3 +35,4 @@ species_suggestions:
       scientific: "Montastraea cavernosa"
       confidence: 0.193
 species: []
+culled: true

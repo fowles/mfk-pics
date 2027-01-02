@@ -36,8 +36,8 @@ species_suggestions:
       confidence: 0.247
     - scientific: "Callyspongia plicifera"
       confidence: 0.0648
-species:
-- scientific: "Callyspongia plicifera"
-  role: "primary"
-  confidence: 0.2707
-  identified_by: "bioclip-2+bioclip-2.5"
+species: []
+species_reviewed:
+- "primary"
+- "secondary"
+culled: true

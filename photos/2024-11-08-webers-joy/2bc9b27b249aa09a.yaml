@@ -41,4 +41,10 @@ species_suggestions:
     absorbed_by:
       scientific: "Agaricia agaricites"
       confidence: 0.547
-species: []
+species:
+- scientific: "Scarus iseri"
+  role: "primary"
+  identified_by: "human"
+species_reviewed:
+- "primary"
+- "secondary"

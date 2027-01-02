@@ -38,8 +38,11 @@ species_suggestions:
 species:
 - scientific: "Aliger gigas"
   role: "primary"
-  confidence: 1.0
-  identified_by: "bioclip-2+bioclip-2.5"
+  identified_by: "human"
+  confirmed_from: "bioclip-2+bioclip-2.5"
 corrections:
 - "hue-shift"
 - "hue-shift-clarity"
+species_reviewed:
+- "primary"
+- "secondary"

@@ -35,8 +35,7 @@ species_suggestions:
       confidence: 0.0289
     - scientific: "Acropora palmata"
       confidence: 0.0054
-species:
-- scientific: "Dendrogyra cylindrus"
-  role: "primary"
-  confidence: 0.496
-  identified_by: "bioclip-2+bioclip-2.5"
+species: []
+species_reviewed:
+- "primary"
+- "secondary"

@@ -36,7 +36,14 @@ species_suggestions:
     - scientific: "Anisotremus surinamensis"
       confidence: 0.1165
 species:
-- scientific: "Caranx ruber"
+- scientific: "Anisotremus surinamensis"
   role: "primary"
-  confidence: 0.2622
-  identified_by: "bioclip-2"
+  identified_by: "human"
+  confirmed_from: "bioclip-2.5"
+- scientific: "Caranx ruber"
+  role: "secondary"
+  identified_by: "human"
+  confirmed_from: "bioclip-2"
+species_reviewed:
+- "primary"
+- "secondary"

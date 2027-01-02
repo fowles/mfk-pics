@@ -41,3 +41,4 @@ species_suggestions:
     absorbed_by:
       scientific: "Orbicella faveolata"
       confidence: 0.5983
+culled: true
